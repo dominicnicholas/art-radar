@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T22:45:12.883Z",
- "today": "2026-11-29",
+ "updated": "2026-11-30T22:45:11.300Z",
+ "today": "2026-11-30",
  "issues": [
   {
    "title": "Your Weekly Art Happenings November 24–December 1 🌟",
@@ -14,42 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "SUNDAY 11/29",
-   "url": "https://www.instagram.com/p/DgICuD5hIh8/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-november-24-2026",
-   "id": "bar-2026-11-29-print-fair",
-   "category": "Fair",
-   "title": "Print Fair",
-   "description": "Celebrating works on paper from the Print Room",
-   "presenter": "farm projects",
-   "location": "355 Main St., Wellfleet",
-   "online": false,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "time": "11:00 AM–5:00 PM",
-   "lat": 41.938897,
-   "lng": -70.0329285
-  },
-  {
-   "kind": "event",
-   "header": "SUNDAY 11/29",
-   "url": "https://www.eventbrite.com/e/holly-days-at-acm-tickets-2003354755001?aff=ebdsoporgprofile",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-november-24-2026",
-   "id": "bar-2026-11-29-holly-days-at-acm",
-   "category": "Event",
-   "title": "Holly Days at ACM",
-   "description": "A concert by New England Conservatory, printmaking in the studio, and more",
-   "presenter": "Art Complex Museum",
-   "location": "189 Alden St., Duxbury",
-   "online": false,
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "time": "1:00–3:00 PM",
-   "lat": 42.0439846,
-   "lng": -70.6872684
-  },
   {
    "kind": "event",
    "header": "TUESDAY 12/01",
@@ -124,20 +88,6 @@
   }
  ],
  "closings": [
-  {
-   "kind": "closing",
-   "header": "CLOSES 11/29",
-   "url": "https://listart.mit.edu/exhibitions/list-projects-35-pap-souleye-fall",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-november-17-2026",
-   "id": "bar-closes-list-projects-35-pap-souleye-fall",
-   "title": "List Projects 35: Pap Souleye Fall",
-   "description": null,
-   "venue": "MIT List Visual Arts Center",
-   "location": "20 Ames St., Cambridge",
-   "end": "2026-11-29",
-   "lat": 42.3610052,
-   "lng": -71.0878262
-  },
   {
    "kind": "closing",
    "header": "CLOSES 12/05",

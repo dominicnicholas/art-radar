@@ -1,23 +1,8 @@
 {
- "updated": "2026-11-29T22:45:12.884Z",
- "today": "2026-11-29",
- "through": "2026-12-29",
+ "updated": "2026-11-30T22:45:11.301Z",
+ "today": "2026-11-30",
+ "through": "2026-12-30",
  "openings": [
-  {
-   "id": "friends-family-small-works-show",
-   "title": "Friends & Family Small Works Show",
-   "opens": "2026-11-30",
-   "closes": "2027-01-01",
-   "venue": "The Gallery at Jameson & Thompson",
-   "neighborhood": "Jamaica Plain",
-   "blurb": "A collection of small works",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/MG_0765-copy-scaled.jpg",
-   "address": "Jameson & Thompson Picture Framers, Bartlett Square, Jamaica Plain, MA, USA",
-   "lat": 42.3097775,
-   "lng": -71.1071192,
-   "url": "https://artradar.org/exhibition/friends-family-small-works-show",
-   "venueUrl": "https://jamesonandthompson.com/gallery"
-  },
   {
    "id": "open-juried-photography-exhibit",
    "title": "Everything Earthly and Delightful",
