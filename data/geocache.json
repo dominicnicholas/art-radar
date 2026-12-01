@@ -13,5 +13,62 @@
   "lat": 42.3114183,
   "lng": -71.1089062,
   "via": "osm"
+ },
+ "18 Johnny Cake Hill, New Bedford": {
+  "lat": 41.635169,
+  "lng": -70.9231848,
+  "via": "osm"
+ },
+ "8 Hooper Street, Boston": {
+  "lat": 42.2948971,
+  "lng": -71.0690256,
+  "via": "osm"
+ },
+ "24 Pearl Street, Provincetown": {
+  "lat": 42.0555234,
+  "lng": -70.1848043,
+  "via": "osm"
+ },
+ "722 Binnenwater Lane, Kingston, NY": null,
+ "6 & 20 Vernon St. + 57 Central Street, Somerville": null,
+ "160 Pearl Street, Fitchburg": {
+  "lat": 42.5884091,
+  "lng": -71.7898567,
+  "via": "osm"
+ },
+ "45 1/2 Commonwealth Avenue, Concord": {
+  "lat": 42.4565529,
+  "lng": -71.3934367,
+  "via": "osm"
+ },
+ "580 Mount Auburn Street, Cambridge": {
+  "lat": 42.3753042,
+  "lng": -71.1431123,
+  "via": "osm"
+ },
+ "98A Green Street, Jamaica Plain": {
+  "lat": 42.3099555,
+  "lng": -71.1057813,
+  "via": "osm"
+ },
+ "12 Quincy Street, Cambridge": {
+  "lat": 42.3726096,
+  "lng": -71.1145763,
+  "via": "osm"
+ },
+ "285 Washington Street, Somerville": {
+  "lat": 42.3797235,
+  "lng": -71.0982175,
+  "via": "osm"
+ },
+ "500 Broadway, Chelsea": {
+  "lat": 42.3935002,
+  "lng": -71.0335351,
+  "via": "osm"
+ },
+ "45 Pearl Street, Cambridge": {
+  "lat": 42.3639454,
+  "lng": -71.1038247,
+  "via": "osm"
  }
 }
