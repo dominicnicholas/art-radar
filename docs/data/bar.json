@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T01:15:18.014Z",
- "today": "2026-12-01",
+ "updated": "2026-12-02T23:03:42.193Z",
+ "today": "2026-12-02",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 1–8 🌟",
@@ -14,78 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/01",
-   "url": "https://mitmuseum.mit.edu/programs/surge-a-participatory-performance-on-sea-level-rise",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-01-surge",
-   "category": "Performance-Workshop",
-   "title": "Surge",
-   "description": "A participatory performance on sea level rise, led by choreographer Jessie Jeanne Stinnett and Boston Dance Theater",
-   "presenter": "MIT Museum",
-   "location": "314 Main St., Cambridge",
-   "online": false,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "time": "6:00–7:30 PM",
-   "lat": 42.3623074,
-   "lng": -71.0867318
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/01",
-   "url": "https://www.instagram.com/p/DgIfNqXJfNL/?img_index=1",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-01-queer-liberation-in-practice",
-   "category": "Conversation",
-   "title": "Queer Liberation in Practice",
-   "description": "Join the People’s Coalition for Part II: After Stonewall, a free virtual session examining the roots of queer resistance.",
-   "presenter": "Queer History Boston and the Queer Neighborhood Council",
-   "location": null,
-   "online": true,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "time": "6:00–7:30 PM",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/01",
-   "url": "https://www.instagram.com/p/DgIfNqXJfNL/?img_index=1",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-november-24-2026",
-   "id": "bar-2026-12-01-impenetrable-landscapes",
-   "category": "Performance + Screening",
-   "title": "Impenetrable Landscapes",
-   "description": "A dance performance by Jenny Oliver, presented in dialogue with Alice Miceli’s exhibition \"Impenetrable Landscapes.\" Followed by a screening of a pre-recorded artist talk with Miceli and curator Michael Orwicz.",
-   "presenter": "Boston Center for the Arts",
-   "location": "Mills Gallery, 551 Tremont St.",
-   "online": false,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "time": "6:00–8:00 PM",
-   "lat": 42.34445069999999,
-   "lng": -71.07125979999999
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/01",
-   "url": "https://www.arts-action.com/workshops-events/web-design",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-01-artistic-web-design",
-   "category": "Workshop",
-   "title": "Artistic Web Design",
-   "description": "Christina Balch will discuss media editing, artist statements, website building, and budgeting & budget tracking for artists.",
-   "presenter": "Arts Action Consortium",
-   "location": "Cultural Equity Incubator, 94 Green St.",
-   "online": false,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "time": "6:30–8:30 PM",
-   "lat": 42.3114183,
-   "lng": -71.1089062
-  },
   {
    "kind": "event",
    "header": "WEDNESDAY 12/02",
@@ -672,16 +600,6 @@
   }
  ],
  "opencalls": [
-  {
-   "kind": "opencall",
-   "header": "APPLYTHROUGH 12/01",
-   "url": "https://www.nefa.org/CreateSpatialJustice",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-call-open-call-public-art-for-spatial-justice",
-   "title": "Open Call: Public Art for Spatial Justice",
-   "description": "NEFA's Public Art for Spatial Justice grants range from $15,000 to $30,000 for up to a two-year grant period, starting March 2027. Projects must take place in Massachusetts and creatively cultivate expressions or embodiments of spatial justice through public art-making. All artistic disciplines are welcome to apply.",
-   "deadline": "2026-12-01"
-  },
   {
    "kind": "opencall",
    "header": "APPLYTHROUGH 12/03",

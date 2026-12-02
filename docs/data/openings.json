@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T01:15:18.014Z",
- "today": "2026-12-01",
- "through": "2026-12-31",
+ "updated": "2026-12-02T23:03:42.194Z",
+ "today": "2026-12-02",
+ "through": "2027-01-01",
  "openings": [
   {
    "id": "open-juried-photography-exhibit",
@@ -257,6 +257,21 @@
    "lng": -71.0878262,
    "url": "https://artradar.org/exhibition/list-projects-36-will-stovall",
    "venueUrl": "https://listart.mit.edu/"
+  },
+  {
+   "id": "response",
+   "title": "Response",
+   "opens": "2027-01-01",
+   "closes": "2027-01-31",
+   "venue": "Kingston Gallery",
+   "neighborhood": "South End",
+   "blurb": null,
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/13-Custody-2010-scaled.jpg",
+   "address": "450 Harrison Avenue suite 43, Boston, MA 02118, USA",
+   "lat": 42.342671,
+   "lng": -71.0645701,
+   "url": "https://artradar.org/exhibition/response",
+   "venueUrl": "https://www.kingstongallery.com/"
   }
  ]
 }
