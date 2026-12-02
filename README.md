@@ -42,13 +42,27 @@ Requires Node.js 18 or newer. No npm packages are needed.
 2. Test: `node update.mjs --force-notify --weekly --new-issue`
 3. Schedule: `./install-mac.sh` (pass an hour and minute to change the daily time, e.g. `./install-mac.sh 18 30`).
 
-`git push` must work in this folder without prompting.
+### GitHub access (deploy key)
+
+The job pushes map data to GitHub with its own **deploy key**: an SSH key that only works for this repo and never expires. With `gitSshKey` set in `config.json`, the job uses that key and nothing else. It ignores your other GitHub logins (work account, `gh auth switch`, Keychain, `~/.ssh/config`, global git settings), so they can't break it. The key lives in `~/.ssh`, never in the repo (`config.json` is gitignored too).
+
+1. Create the key (no passphrase, so the job can run unattended):
+   ```bash
+   ssh-keygen -t ed25519 -N "" -C "art-radar daily job" -f ~/.ssh/art-radar-deploy
+   ```
+2. Copy the public half: `pbcopy < ~/.ssh/art-radar-deploy.pub`
+3. On GitHub, signed in to your personal account, open the repo's **Settings → Deploy keys → Add deploy key**. Paste it, tick **Allow write access**, and save.
+4. In `config.json`, set `"gitSshKey": "~/.ssh/art-radar-deploy"`. Optionally set `gitName` and `gitEmail` for the job's commits.
+5. Check it: `node update.mjs --check-git` should print `GitHub access OK (deploy key …)`.
+
+Without `gitSshKey`, the job uses whatever GitHub login the Mac has, which can break when you switch accounts.
 
 ## Everyday use
 
 - Run now: `launchctl kickstart gui/$(id -u)/org.artradar.openings`
 - Log: `logs/update.log`
 - Stop: `launchctl bootout gui/$(id -u)/org.artradar.openings`
-- Options: `--no-push`, `--no-notify`, `--force-notify`, `--weekly`, `--new-issue`
+- Check GitHub access: `node update.mjs --check-git`
+- Options: `--no-push`, `--no-notify`, `--force-notify`, `--weekly`, `--new-issue`, `--check-git`
 
 Map tiles © OpenStreetMap contributors. Listings belong to Boston Art Radar and Boston Art Review; every item links back to its source.

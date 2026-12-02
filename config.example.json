@@ -3,5 +3,8 @@
   "ntfyTopic": "",
   "windowDays": 30,
   "weeklyRoundupDay": 0,
-  "openCallReminderDays": 3
+  "openCallReminderDays": 3,
+  "gitSshKey": "~/.ssh/art-radar-deploy",
+  "gitName": "Dominic Nicholas",
+  "gitEmail": ""
 }

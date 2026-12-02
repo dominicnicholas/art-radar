@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Boston art map: refresh Art Radar openings and Boston Art Review's Weekly Happenings,
 // publish the map data, and send alerts.
-// Usage: node update.mjs [--no-push] [--no-notify] [--force-notify] [--weekly] [--new-issue]
+// Usage: node update.mjs [--no-push] [--no-notify] [--force-notify] [--weekly] [--new-issue] [--check-git]
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
@@ -25,7 +25,29 @@ const HOODS = { southend: 'South End', back_bay: 'Back Bay', fen: 'Fenway', walt
   fort_point: 'Fort Point', chinatown: 'Chinatown' };
 const hood = s => s ? (HOODS[s] || s.split('_').map(w => w[0].toUpperCase() + w.slice(1)).join(' ')) : null;
 const decode = s => s == null ? s : s.replace(/&#0?38;|&amp;/g, '&').replace(/&#8217;|&#039;|&#39;/g, '’').replace(/&#8220;|&#8221;|&quot;/g, '"').replace(/&#8211;/g, '–').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
-const git = (...a) => execFileSync('git', ['-C', ROOT, ...a], { stdio: 'pipe' }).toString();
+// Git access for publishing. With "gitSshKey" in config.json, the job signs in to GitHub with that key only
+// (a deploy key for this repo), ignoring the Mac's other GitHub logins: global/system git config (credential
+// helpers, URL rewrites, identity), ssh-agent and ~/.ssh/config. Only this repo's own .git/config still applies.
+const home = p => p && p.replace(/^~(?=\/|$)/, process.env.HOME || '');
+const SSH_KEY = home(cfg.gitSshKey || '');
+const REPO = cfg.githubRepo || 'dominicnicholas/art-radar';
+const REMOTE = SSH_KEY ? `git@github.com:${REPO}.git` : 'origin';
+const cleanEnv = () => Object.fromEntries(Object.entries(process.env).filter(([k]) => !/^GIT_CONFIG|^GIT_ASKPASS$|^SSH_ASKPASS$|^GIT_SSH|^SSH_AUTH_SOCK$/.test(k)));
+const GIT_ENV = { ...(SSH_KEY ? cleanEnv() : process.env), GIT_TERMINAL_PROMPT: '0',
+  ...(SSH_KEY ? { GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1', GIT_SSH_COMMAND: `ssh -F /dev/null -i "${SSH_KEY}" -o IdentitiesOnly=yes -o IdentityAgent=none -o StrictHostKeyChecking=accept-new -o BatchMode=yes` } : {}) };
+const GIT_OPTS = [...(SSH_KEY ? ['-c', 'credential.helper='] : []),
+  ...((cfg.gitName || SSH_KEY) ? ['-c', `user.name=${cfg.gitName || 'art-radar daily job'}`] : []),
+  ...((cfg.gitEmail || SSH_KEY) ? ['-c', `user.email=${cfg.gitEmail || REPO.split('/')[0] + '@users.noreply.github.com'}`] : [])];
+const git = (...a) => execFileSync('git', ['-C', ROOT, ...GIT_OPTS, ...a], { stdio: 'pipe', env: GIT_ENV }).toString();
+const gitErr = e => { const L = (e.stderr?.toString() || e.message).split('\n').map(l => l.trim()).filter(Boolean);
+  return (L.find(l => /^(fatal|error|ERROR|remote: error)|denied|Permission|not found|Could not/i.test(l) && !/^hint:/.test(l)) || L.find(l => !/^hint:/.test(l)) || 'unknown error').replace(/^(fatal|error): /, ''); };
+const KEY_MISSING = SSH_KEY && !existsSync(SSH_KEY) ? `the GitHub key ${cfg.gitSshKey} (gitSshKey in config.json) doesn't exist` : null;
+if (args.has('--check-git')) {                                // test GitHub access without changing anything
+  if (KEY_MISSING) { console.error('GitHub access FAILED: ' + KEY_MISSING); process.exit(1); }
+  try { git('push', '--dry-run', REMOTE, 'HEAD:refs/heads/access-check'); console.log(`GitHub access OK (${SSH_KEY ? 'deploy key ' + cfg.gitSshKey : 'Mac default login'}).`); }
+  catch (e) { console.error('GitHub access FAILED: ' + gitErr(e)); process.exitCode = 1; }
+  process.exit();
+}
 
 // --- dates -----------------------------------------------------------------
 const ymd = (d = new Date()) => d.toLocaleDateString('en-CA', { timeZone: TZ });
@@ -156,7 +178,8 @@ async function notify({ title, body, click }) {
 const statePath = join(ROOT, '.state.json');
 const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {};
 const today = ymd(), errors = [];
-if (PUSH) { try { git('pull', '--rebase', '--autostash', '-q'); } catch (e) { errors.push('could not pull from GitHub: ' + e.message.split('\n')[0]); } }
+if (PUSH && KEY_MISSING) errors.push('could not reach GitHub: ' + KEY_MISSING);
+else if (PUSH) { try { git('pull', '--rebase', '--autostash', '-q', REMOTE, 'main'); } catch (e) { errors.push('could not pull from GitHub: ' + gitErr(e)); } }
 mkdirSync(join(ROOT, 'docs/data'), { recursive: true }); mkdirSync(join(ROOT, 'data'), { recursive: true });
 const write = (name, obj) => writeFileSync(join(ROOT, 'docs/data', name), JSON.stringify(obj, null, 1) + '\n');
 
@@ -182,11 +205,11 @@ if (ar || bar) {                                             // calendar feed: k
   writeFileSync(join(ROOT, 'docs/calendar.ics'), buildIcs({ openings: ar || prev('openings.json')?.openings || [], bar: bar || prev('bar.json'), name: 'Boston art: openings & events', siteUrl: SITE_URL }));
 }
 
-if (PUSH && (ar || bar)) {
+if (PUSH && !KEY_MISSING && (ar || bar)) {
   try {
     git('add', 'docs/data', 'docs/calendar.ics', 'data');
-    if (git('status', '--porcelain', 'docs/data', 'docs/calendar.ics', 'data').trim()) { git('commit', '-q', '-m', `Update map data for ${today}`); git('push', '-q'); console.log('Pushed updated map data.'); }
-  } catch (e) { errors.push('could not push to GitHub: ' + e.message.split('\n')[0]); }
+    if (git('status', '--porcelain', 'docs/data', 'docs/calendar.ics', 'data').trim()) { git('commit', '-q', '-m', `Update map data for ${today}`); git('push', '-q', REMOTE, 'HEAD:main'); console.log('Pushed updated map data.'); }
+  } catch (e) { errors.push('could not push to GitHub: ' + gitErr(e)); }
 }
 
 if (!args.has('--no-notify')) {
