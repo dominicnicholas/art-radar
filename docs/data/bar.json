@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T23:06:16.706Z",
- "today": "2026-12-02",
+ "updated": "2026-12-03T22:48:51.157Z",
+ "today": "2026-12-03",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 1–8 🌟",
@@ -14,60 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/02",
-   "url": "https://www.whalingmuseum.org/program/art-talks-may-babcock/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-02-may-babcock",
-   "category": "Artist Talk",
-   "title": "May Babcock",
-   "description": "In conjunction with \"New Ecologies\"",
-   "presenter": "New Bedford Whaling Museum",
-   "location": "18 Johnny Cake Hill, New Bedford",
-   "online": false,
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "12:00–1:00 PM",
-   "lat": 41.635169,
-   "lng": -70.9231848
-  },
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/02",
-   "url": "https://www.eventbrite.com/e/artisans-asylum-speaker-series-michele-lauriat-tickets-2004740102613",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-02-michele-lauriat",
-   "category": "Artist Talk",
-   "title": "Michele Lauriat",
-   "description": null,
-   "presenter": "Artisans Asylum",
-   "location": "96 Holton St.",
-   "online": false,
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "7:00–8:00 PM",
-   "lat": 42.359887,
-   "lng": -71.1377368
-  },
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/02",
-   "url": "https://www.instagram.com/p/DgAuqKuh65x/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-02-jeremy-dennis",
-   "category": "Artist Talk",
-   "title": "Jeremy Dennis",
-   "description": "The artist will be joined in conversation by Isabella Fernanda to discuss her opening performance, \"Hold Me America, We Are the Beautiful.\" This event is presented in conjunction with Dennis's solo exhibition \"The Course of Liberty\"",
-   "presenter": "Airtight Garage",
-   "location": null,
-   "online": true,
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "7:00–8:00 PM",
-   "lat": null,
-   "lng": null
-  },
   {
    "kind": "event",
    "header": "THURSDAY 12/03",
