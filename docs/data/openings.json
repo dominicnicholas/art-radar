@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-03T22:48:51.157Z",
- "today": "2026-12-03",
- "through": "2027-01-02",
+ "updated": "2026-12-04T22:48:58.207Z",
+ "today": "2026-12-04",
+ "through": "2027-01-03",
  "openings": [
-  {
-   "id": "solo-exhibition-oscar-morel",
-   "title": "Solo Exhibition: Oscar Morel",
-   "opens": "2026-12-04",
-   "closes": "2027-01-16",
-   "venue": "LaMontagne Gallery",
-   "neighborhood": "South End",
-   "blurb": "Solo exhibition by Oscar Morel.",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/LMG_oscar_morel_untitled-scaled.jpg",
-   "address": "450 Harrison Avenue #1, Boston, MA 02118, USA",
-   "lat": 42.342671,
-   "lng": -71.0645701,
-   "url": "https://artradar.org/exhibition/solo-exhibition-oscar-morel",
-   "venueUrl": "https://www.lamontagnegallery.com/"
-  },
   {
    "id": "100-and-under-holiday-exhibition",
    "title": "100 and Under: Holiday Exhibition",
