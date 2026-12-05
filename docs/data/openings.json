@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-04T22:48:58.207Z",
- "today": "2026-12-04",
- "through": "2027-01-03",
+ "updated": "2026-12-05T23:22:43.353Z",
+ "today": "2026-12-05",
+ "through": "2027-01-04",
  "openings": [
-  {
-   "id": "100-and-under-holiday-exhibition",
-   "title": "100 and Under: Holiday Exhibition",
-   "opens": "2026-12-05",
-   "closes": "2026-12-31",
-   "venue": "Gateway Arts",
-   "neighborhood": "Brookline",
-   "blurb": "All works in this buy-off-the-wall exhibition are priced at $100 or less.",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/4140.-Mimi-Clark.-Caryl-Park.-2026.-acrylic-on-canvas.-10-x-8-in-scaled.jpg",
-   "address": "Gateway Arts - Studio Art Center, Gallery, and Store, Station Street, Brookline, MA, USA",
-   "lat": 42.33271209999999,
-   "lng": -71.11773749999999,
-   "url": "https://artradar.org/exhibition/100-and-under-holiday-exhibition",
-   "venueUrl": "https://gatewayarts.org/"
-  },
   {
    "id": "maintenance-manifesto-mending-the-space",
    "title": "maintenance manifesto: mending the space",
