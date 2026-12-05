@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:48:58.207Z",
- "today": "2026-12-04",
+ "updated": "2026-12-05T23:01:18.005Z",
+ "today": "2026-12-05",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 1–8 🌟",
@@ -16,78 +16,6 @@
  "events": [
   {
    "kind": "event",
-   "header": "FRIDAY 12/04",
-   "url": "https://www.kingstongallery.com",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-04--mirror-mirror-a-clutter-of-roses-",
-   "category": "Opening Reception",
-   "title": "\"Mirror, Mirror\" + \"A Clutter of Roses\"",
-   "description": "Featuring works by Mira Cantor and Nat Martin",
-   "presenter": "Kingston Gallery",
-   "location": "450 Harrison Ave. #43",
-   "online": false,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "5:00–8:00 PM",
-   "lat": 42.342671,
-   "lng": -71.0645701
-  },
-  {
-   "kind": "event",
-   "header": "FRIDAY 12/04",
-   "url": "https://fawc.org/events/december-fawc-friday-poet-taylor-johnson-and-artist-jonathan-lyndon-chase/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-04-taylor-johnson-jonathan-lyndon-chase",
-   "category": "Fawc Friday",
-   "title": "Taylor Johnson + Jonathan Lyndon Chase",
-   "description": null,
-   "presenter": "Fine Arts Work Center",
-   "location": "24 Pearl St., Provincetown",
-   "online": false,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "5:00–9:00 PM",
-   "lat": 42.0555234,
-   "lng": -70.1848043
-  },
-  {
-   "kind": "event",
-   "header": "FRIDAY 12/04",
-   "url": "https://bostonarts.org/event/jenny-oliver-performance-screening-of-alice-miceli-michael-orwicz-talk/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-04-impenetrable-landscapes",
-   "category": "Performance + Screening",
-   "title": "Impenetrable Landscapes",
-   "description": "A dance performance by Jenny Oliver, presented in dialogue with Alice Miceli’s exhibition \"Impenetrable Landscapes.\" Followed by a screening of a pre-recorded artist talk with Miceli and curator Michael Orwicz.",
-   "presenter": "Boston Center for the Arts",
-   "location": "Mills Gallery, 551 Tremont St.",
-   "online": false,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "6:00–8:00 PM",
-   "lat": 42.34445069999999,
-   "lng": -71.07125979999999
-  },
-  {
-   "kind": "event",
-   "header": "FRIDAY 12/04",
-   "url": "https://www.bostoncyberarts.org",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-04--drawing-the-target-around-the-arrow-",
-   "category": "Opening Reception",
-   "title": "\"Drawing the Target Around the Arrow\"",
-   "description": null,
-   "presenter": "Boston Cyberarts Gallery",
-   "location": "141 Green St., Jamaica Plain",
-   "online": false,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "6:00–8:00 PM",
-   "lat": 42.3104102,
-   "lng": -71.1075309
-  },
-  {
-   "kind": "event",
    "header": "FRI.12/04–SUN.12/06",
    "url": "https://smfa.tufts.edu/events-exhibitions/art-sale",
    "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
@@ -101,8 +29,8 @@
    "start": "2026-12-04",
    "end": "2026-12-06",
    "time": null,
-   "lat": 42.33856369999999,
-   "lng": -71.0966091
+   "lat": null,
+   "lng": null
   },
   {
    "kind": "event",
@@ -119,8 +47,8 @@
    "start": "2026-12-05",
    "end": "2026-12-05",
    "time": "10:00 AM–4:00 PM",
-   "lat": 42.2483362,
-   "lng": -71.1571319
+   "lat": 42.2484836,
+   "lng": -71.1570061
   },
   {
    "kind": "event",
@@ -137,8 +65,8 @@
    "start": "2026-12-05",
    "end": "2026-12-05",
    "time": "12:00–2:00 PM",
-   "lat": 42.3368427,
-   "lng": -71.09935709999999
+   "lat": 42.3368244,
+   "lng": -71.0993086
   },
   {
    "kind": "event",
@@ -191,8 +119,8 @@
    "start": "2026-12-05",
    "end": "2026-12-05",
    "time": "1:00–4:00 PM",
-   "lat": 42.367684,
-   "lng": -71.1822016
+   "lat": 42.3675649,
+   "lng": -71.1821622
   },
   {
    "kind": "event",
@@ -317,8 +245,8 @@
    "start": "2026-12-08",
    "end": "2026-12-08",
    "time": "9:30 AM–4:00 PM",
-   "lat": 42.34445069999999,
-   "lng": -71.07125979999999
+   "lat": 42.3447601,
+   "lng": -71.071426
   },
   {
    "kind": "event",
@@ -369,8 +297,8 @@
    "venue": "Gallery 360 at Northeastern University",
    "location": "360 Huntington Ave., Boston",
    "end": "2026-12-05",
-   "lat": 42.3398578,
-   "lng": -71.088109
+   "lat": 42.3389515,
+   "lng": -71.0893854
   },
   {
    "kind": "closing",
@@ -397,8 +325,8 @@
    "venue": "Boston Athenaeum",
    "location": "10 1/2 Beacon St., Boston",
    "end": "2026-12-12",
-   "lat": 42.3579479,
-   "lng": -71.06204249999999
+   "lat": 42.3579152,
+   "lng": -71.0620806
   }
  ],
  "opencalls": [

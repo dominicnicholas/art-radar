@@ -70,5 +70,36 @@
   "lat": 42.3639454,
   "lng": -71.1038247,
   "via": "osm"
+ },
+ "230 Fenway, 10:00 AM–8:00 PM (Fri.) + 10:00 AM–5:00 PM (Sat. + Sun.)": null,
+ "123 High Street, Dedham": {
+  "lat": 42.2484836,
+  "lng": -71.1570061,
+  "via": "osm"
+ },
+ "621 Huntington Avenue, Boston": {
+  "lat": 42.3368244,
+  "lng": -71.0993086,
+  "via": "osm"
+ },
+ "83 Spring Street, Watertown": {
+  "lat": 42.3675649,
+  "lng": -71.1821622,
+  "via": "osm"
+ },
+ "539 Tremont Street, Boston": {
+  "lat": 42.3447601,
+  "lng": -71.071426,
+  "via": "osm"
+ },
+ "10 1/2 Beacon Street, Boston": {
+  "lat": 42.3579152,
+  "lng": -71.0620806,
+  "via": "osm"
+ },
+ "360 Huntington Avenue, Boston": {
+  "lat": 42.3389515,
+  "lng": -71.0893854,
+  "via": "osm"
  }
 }
