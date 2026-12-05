@@ -1,6 +1,7 @@
 // Boston Art Review "Weekly Happenings": read recent issues from Mailchimp's public archive
 // and turn them into dated events, closing shows, open calls and articles.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { fetchText, request, httpError } from './net.mjs';
 
 export const FEED = 'https://us17.campaign-archive.com/feed?u=ea83bc1f42383298569cb53c7&id=274aefc88d';
 const UA = { headers: { 'user-agent': 'art-radar-openings-map (personal, weekly)' } };
@@ -107,16 +108,14 @@ export function parseIssue(html, issueDate, issueUrl) {
 }
 
 export async function recentIssues(n = 2) {
-  const r = await fetch(FEED, UA); if (!r.ok) throw new Error(`newsletter archive returned HTTP ${r.status}`);
-  const xml = await r.text();
+  const xml = await fetchText(FEED, { ...UA, name: 'the newsletter archive (campaign-archive.com)' });
   const items = [...xml.matchAll(/<item>[\s\S]*?<\/item>/g)].map(m => m[0]).map(it => ({
     title: decode(((it.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '').replace(/^<!\[CDATA\[|\]\]>$/g, '')).trim(), url: ((it.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '').trim(),
     date: new Date((it.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1]).toISOString().slice(0, 10) }))
     .filter(i => /weekly-art-happenings|weekly art happenings/i.test(i.url + i.title)).slice(0, n);
   if (!items.length) throw new Error('no Weekly Happenings issues found in the newsletter archive');
   for (const it of items) {
-    const p = await fetch(it.url, UA); if (!p.ok) throw new Error(`newsletter issue ${it.url} returned HTTP ${p.status}`);
-    it.entries = parseIssue(await p.text(), it.date, it.url);
+    it.entries = parseIssue(await fetchText(it.url, { ...UA, name: `newsletter issue "${it.title}" (${it.url})` }), it.date, it.url);
   }
   return items;
 }
@@ -140,10 +139,12 @@ export function makeGeocoder(cachePath, venues) {
     if (q in cache) return cache[q];
     const wait = last + 1100 - Date.now(); if (wait > 0) await new Promise(r => setTimeout(r, wait)); last = Date.now();
     const u = 'https://nominatim.openstreetmap.org/search?' + new URLSearchParams({ q, format: 'jsonv2', limit: '1', countrycodes: 'us', viewbox: '-73.6,45.1,-69.8,41.0', bounded: '1' });
-    const r = await fetch(u, { headers: { 'user-agent': 'art-radar-openings-map/1.0 (personal map of Boston art events)' } });
-    let res = null;
-    if (r.ok) { const j = await r.json(); if (j[0]) res = { lat: +j[0].lat, lng: +j[0].lon, via: 'osm' }; }
-    else if (r.status !== 404) return null;                    // temporary failure: don't cache, retry next run
+    let r, res = null;
+    try {                                                      // a failed lookup only leaves this event off the map
+      r = await request(u, { name: 'OpenStreetMap geocoder', timeoutMs: 30000, headers: { 'user-agent': 'art-radar-openings-map/1.0 (personal map of Boston art events)' } });
+      if (r.ok) { const j = JSON.parse(await r.text()); if (j[0]) res = { lat: +j[0].lat, lng: +j[0].lon, via: 'osm' }; }
+    } catch (e) { console.warn(`Couldn't place "${q}" on the map: ${e.message}`); return null; }   // don't cache, retry next run
+    if (!r.ok && r.status !== 404) { console.warn(`Couldn't place "${q}" on the map: ${httpError('OpenStreetMap geocoder', r)}`); return null; }
     cache[q] = res; dirty = true; return res;
   }
   geocode.save = () => { if (dirty) writeFileSync(cachePath, JSON.stringify(cache, null, 1) + '\n'); };

@@ -8,6 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { recentIssues, makeGeocoder } from './bar.mjs';
 import { buildIcs } from './ics.mjs';
+import { fetchText, request, httpError, why } from './net.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const args = new Set(process.argv.slice(2));
@@ -69,8 +70,7 @@ function records(s, type) {
   }
   return out;
 }
-const page = async p => { const r = await fetch('https://artradar.org/' + p, { headers: { 'user-agent': 'art-radar-openings-map (personal, daily)' } });
-  if (!r.ok) throw new Error(`artradar.org/${p} returned HTTP ${r.status}`); return flight(await r.text()); };
+const page = async p => flight(await fetchText('https://artradar.org/' + p, { headers: { 'user-agent': 'art-radar-openings-map (personal, daily)' } }));
 
 async function getArtRadar() {
   const [cal, map] = await Promise.all([page('calendar'), page('map')]);
@@ -163,9 +163,11 @@ function buildAlerts(today, ar, bar, { weekly, newIssue }) {
 async function notify({ title, body, click }) {
   const text = Buffer.byteLength(body) > 3900 ? body.slice(0, 3700).replace(/\n[^\n]*$/, '') + '\n… more on the map' : body;
   if (NTFY_TOPIC) {
-    const r = await fetch('https://ntfy.sh/' + encodeURIComponent(NTFY_TOPIC), { method: 'POST', body: text,
-      headers: { Title: title.replace(/[^\x20-\x7E]/g, ''), Tags: 'art', ...((click || SITE_URL) ? { Click: click || SITE_URL } : {}) } });
-    if (!r.ok) console.error(`ntfy returned HTTP ${r.status}`);
+    try {
+      const r = await request('https://ntfy.sh/' + encodeURIComponent(NTFY_TOPIC), { name: 'ntfy.sh (phone alerts)', timeoutMs: 30000, method: 'POST', body: text,
+        headers: { Title: title.replace(/[^\x20-\x7E]/g, ''), Tags: 'art', ...((click || SITE_URL) ? { Click: click || SITE_URL } : {}) } });
+      if (!r.ok) console.error(`Phone alert "${title}" not sent: ${httpError('ntfy.sh', r)}`);
+    } catch (e) { console.error(`Phone alert "${title}" not sent: ${e.message}`); }
   }
   if (process.platform === 'darwin') {
     const esc = s => s.replace(/\\/g, '\\\\').replace(/"/g, '\\"');
@@ -189,11 +191,11 @@ try {
   const through = addDays(today, WINDOW_DAYS);
   ar = arAll.filter(x => x.opens > today && x.opens <= through).sort((a, b) => a.opens.localeCompare(b.opens) || a.venue.localeCompare(b.venue) || a.title.localeCompare(b.title));
   console.log(`Art Radar: ${ar.length} openings through ${through}`);
-} catch (e) { errors.push('Art Radar: ' + e.message); }
+} catch (e) { errors.push('Art Radar: ' + why(e)); }
 try {
   const r = await getBar(venues, arAll, today); bar = r.data; latest = r.latest;
   console.log(`Weekly Happenings: ${bar.events.length} upcoming events (${bar.events.filter(e => e.lat != null).length} mapped), ${bar.opencalls.length} open calls, ${bar.closings.length} closing — latest issue ${latest.date}`);
-} catch (e) { errors.push('Weekly Happenings: ' + e.message); }
+} catch (e) { errors.push('Weekly Happenings: ' + why(e)); }
 
 if (ar) {
   for (const o of ar) { const rc = bar?.events.find(e => e.show === o.id); if (rc) o.reception = { date: rc.start, time: rc.time, url: rc.url }; }
