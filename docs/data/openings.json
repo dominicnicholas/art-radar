@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-05T23:23:44.329Z",
- "today": "2026-12-05",
- "through": "2027-01-04",
+ "updated": "2026-12-06T22:45:17.525Z",
+ "today": "2026-12-06",
+ "through": "2027-01-05",
  "openings": [
-  {
-   "id": "maintenance-manifesto-mending-the-space",
-   "title": "maintenance manifesto: mending the space",
-   "opens": "2026-12-06",
-   "closes": "2027-01-23",
-   "venue": "Behind VA Shadows Gallery",
-   "neighborhood": "Cambridge",
-   "blurb": null,
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/elementor-placeholder-image.png",
-   "address": "Behind VA Shadows Gallery, Linden Street, Cambridge, MA, USA",
-   "lat": 42.3727641,
-   "lng": -71.1171172,
-   "url": "https://artradar.org/exhibition/maintenance-manifesto-mending-the-space",
-   "venueUrl": "https://behindvashadows.com/"
-  },
   {
    "id": "2026-emerging-artists-exhibition",
    "title": "2026 Emerging Artists Exhibition",
