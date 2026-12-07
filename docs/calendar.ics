@@ -11,68 +11,8 @@ X-WR-CALDESC:Openings from Boston Art Radar and events from Boston Art Revi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:opening-2026-emerging-artists-exhibition@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
-SUMMARY:Opens: 2026 Emerging Artists Exhibition (Boston City Hall Galleries
- )
-LOCATION:1 City Hall Square\, Boston\, MA
-DESCRIPTION:Juried group show of emerging artists.\nOn view through 2027-02
- -26\nhttps://artradar.org/exhibition/2026-emerging-artists-exhibition
-URL:https://artradar.org/exhibition/2026-emerging-artists-exhibition
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
-UID:opening-first-night-50th-anniversary-retrospective@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
-SUMMARY:Opens: 50 Years of First Night: Ephemera (Boston City Hall Gallerie
- s)
-LOCATION:1 City Hall Square\, Boston\, MA
-DESCRIPTION:A selection of quilts and costumes made in the last 50 years of
-  First Night\nOn view through 2027-02-26\nhttps://artradar.org/exhibition/
- first-night-50th-anniversary-retrospective
-URL:https://artradar.org/exhibition/first-night-50th-anniversary-retrospect
- ive
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
-UID:opening-haitian-artists-assembly-of-massachusetts@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
-SUMMARY:Opens: Haitian Artists Assembly of Massachusetts (Boston City Hall 
- Galleries)
-LOCATION:1 City Hall Square\, Boston\, MA
-DESCRIPTION:Group exhibition celebrating Haitian culture.\nOn view through 
- 2027-02-26\nhttps://artradar.org/exhibition/haitian-artists-assembly-of-ma
- ssachusetts
-URL:https://artradar.org/exhibition/haitian-artists-assembly-of-massachuset
- ts
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
-UID:opening-leg-room@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
-SUMMARY:Opens: Maria Cazzato: Leg Room (Boston City Hall Galleries)
-LOCATION:1 City Hall Square\, Boston\, MA
-DESCRIPTION:Monumental paintings of fat legs recast as columns question the
-  female nude\nOn view through 2027-02-26\nhttps://artradar.org/exhibition/
- leg-room
-URL:https://artradar.org/exhibition/leg-room
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
 UID:opening-debra-fleury-human@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -86,7 +26,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-glancing-back-fifty-years-murray-dewart@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -101,7 +41,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-good-deal@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -115,7 +55,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-curatorial-practices-exhibition-2026@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -129,7 +69,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -142,7 +82,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -155,7 +95,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -168,7 +108,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -180,70 +120,8 @@ URL:https://artradar.org/exhibition/response
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-04-smfa-art-sale@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Sale: SMFA Art Sale
-LOCATION:230 Fenway\, 10:00 AM–8:00 PM (Fri.) + 10:00 AM–5:00 PM (Sat. 
- + Sun.)
-DESCRIPTION:Featuring works by students\, alumni\, faculty\, and friends of
-  SMFA across all mediums\, the sale showcases the vibrancy of the SMFA com
- munity and supports Student financial aid.\nPresented by SMFA at Tufts\nht
- tps://smfa.tufts.edu/events-exhibitions/art-sale\nFrom Boston Art Review
- ’s Weekly Happenings
-URL:https://smfa.tufts.edu/events-exhibitions/art-sale
-CATEGORIES:Sale
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-05-vernon-central-street-open-studios@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Open Studios: Vernon + Central Street Open Studios
-LOCATION:6 & 20 Vernon St. + 57 Central St.\, Somerville
-DESCRIPTION:Presented by Vernon Street and Central Street Studios\nHours: 1
- 2:00–6:00 PM\nhttps://www.vernonstreet.com/events\nFrom Boston Art Revie
- w’s Weekly Happenings
-URL:https://www.vernonstreet.com/events
-CATEGORIES:Open Studios
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-05-reflections-on-winter-light@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Solstice: Reflections on Winter Light
-LOCATION:580 Mount Auburn St.\, Cambridge
-DESCRIPTION:An outdoor journey through large-scale light and sound artworks
-  created by MASARY\, a lantern walk\, and an indoor experience with candle
-  lighting and live music\nPresented by Mount Auburn Cemetery\nHours: 5:00
- –9:30 PM\nhttps://www.eventbrite.com/e/solstice-2026-tickets-19983606545
- 12?aff=oddtdtcreator\nFrom Boston Art Review’s Weekly Happenings
-URL:https://www.eventbrite.com/e/solstice-2026-tickets-1998360654512?aff=od
- dtdtcreator
-CATEGORIES:Solstice
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-06--foremother-@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART:20261206T211100Z
-DTEND:20261206T231100Z
-SUMMARY:Celebration: "Foremother"
-LOCATION:45 1/2 Commonwealth Ave.\, Concord
-DESCRIPTION:A sunset gathering to celebrate the solo exhibition by Alyssa S
- akina Pheobus\nPresented by Sampler by OH Projects\nhttps://www.instagram.
- com/p/DgVPHKdEZnf/?img_index=4\nFrom Boston Art Review’s Weekly Happenin
- gs
-URL:https://www.instagram.com/p/DgVPHKdEZnf/?img_index=4
-CATEGORIES:Celebration
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-2026-12-07-social-emergency-response-center@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261207T220000Z
 DTEND:20261208T010000Z
 SUMMARY:Pop-Up Activation: Social Emergency Response Center
@@ -258,7 +136,7 @@ CATEGORIES:Pop-Up Activation
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-07-joshua-meyer@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261207T233000Z
 DTEND:20261208T010000Z
 SUMMARY:Artist Talk: Joshua Meyer
@@ -275,7 +153,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-07-form-or-function-@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261208T000000Z
 DTEND:20261208T010000Z
 SUMMARY:Picture + Panel: Form or Function?
@@ -291,7 +169,7 @@ CATEGORIES:Picture + Panel
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-08-what-we-build-must-stay@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261208T143000Z
 DTEND:20261208T210000Z
 SUMMARY:Creative Space Summit: What We Build Must Stay
@@ -310,7 +188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-08--every-day-people-chelsea-in-the-1970s-and-1980s-@boston
  -art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261208T220000Z
 DTEND:20261209T000000Z
 SUMMARY:Opening Reception: "Every Day People—Chelsea in the 1970s and 198
@@ -324,7 +202,7 @@ CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-08--feeling-right-in-everyday-life-@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART:20261208T233000Z
 DTEND:20261209T013000Z
 SUMMARY:Opening Reception: "Feeling Right in Everyday Life"
@@ -341,23 +219,8 @@ URL:https://secure.qgiv.com/for/blackhistoryinactionforcambridgeport/event/
 CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-closes-arnold-j-kemp-not-one-thing@boston-art-map
-DTSTAMP:20261206T224517Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Last day: Arnold J. Kemp: Not One Thing (Tufts University Art Galle
- ries)
-DESCRIPTION:Aidekman Arts Center\, 40 Talbot Ave.\, Medford READ THE INTERV
- IEW\nhttps://www.bostonartreview.com/read/arnold-j-kemp-not-one-thing-in-c
- onversation-cierra-michele-peters-issue-17
-URL:https://www.bostonartreview.com/read/arnold-j-kemp-not-one-thing-in-con
- versation-cierra-michele-peters-issue-17
-CATEGORIES:Closing
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-closes-where-s-boston-50-years-later@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -372,7 +235,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-triennial-s-public-art-accelerator@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -388,7 +251,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261206T224517Z
+DTSTAMP:20261207T225010Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT

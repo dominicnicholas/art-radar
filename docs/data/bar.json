@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T22:45:17.525Z",
- "today": "2026-12-06",
+ "updated": "2026-12-07T22:50:10.355Z",
+ "today": "2026-12-07",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 1–8 🌟",
@@ -14,78 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "FRI.12/04–SUN.12/06",
-   "url": "https://smfa.tufts.edu/events-exhibitions/art-sale",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-04-smfa-art-sale",
-   "category": "Sale",
-   "title": "SMFA Art Sale",
-   "description": "Featuring works by students, alumni, faculty, and friends of SMFA across all mediums, the sale showcases the vibrancy of the SMFA community and supports Student financial aid.",
-   "presenter": "SMFA at Tufts",
-   "location": "230 Fenway, 10:00 AM–8:00 PM (Fri.) + 10:00 AM–5:00 PM (Sat. + Sun.)",
-   "online": false,
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": null,
-   "lat": 42.33856369999999,
-   "lng": -71.0966091
-  },
-  {
-   "kind": "event",
-   "header": "SAT.12/05.+SUN.12/06",
-   "url": "https://www.vernonstreet.com/events",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-05-vernon-central-street-open-studios",
-   "category": "Open Studios",
-   "title": "Vernon + Central Street Open Studios",
-   "description": null,
-   "presenter": "Vernon Street and Central Street Studios",
-   "location": "6 & 20 Vernon St. + 57 Central St., Somerville",
-   "online": false,
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "12:00–6:00 PM",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "kind": "event",
-   "header": "SAT.12/05.+SUN.12/06",
-   "url": "https://www.eventbrite.com/e/solstice-2026-tickets-1998360654512?aff=oddtdtcreator",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-05-reflections-on-winter-light",
-   "category": "Solstice",
-   "title": "Reflections on Winter Light",
-   "description": "An outdoor journey through large-scale light and sound artworks created by MASARY, a lantern walk, and an indoor experience with candle lighting and live music",
-   "presenter": "Mount Auburn Cemetery",
-   "location": "580 Mount Auburn St., Cambridge",
-   "online": false,
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "5:00–9:30 PM",
-   "lat": 42.3753042,
-   "lng": -71.1431123
-  },
-  {
-   "kind": "event",
-   "header": "SUNDAY 12/06",
-   "url": "https://www.instagram.com/p/DgVPHKdEZnf/?img_index=4",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-2026-12-06--foremother-",
-   "category": "Celebration",
-   "title": "\"Foremother\"",
-   "description": "A sunset gathering to celebrate the solo exhibition by Alyssa Sakina Pheobus",
-   "presenter": "Sampler by OH Projects",
-   "location": "45 1/2 Commonwealth Ave., Concord",
-   "online": false,
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "4:11 PM",
-   "lat": 42.4565529,
-   "lng": -71.3934367
-  },
   {
    "kind": "event",
    "header": "MONDAY 12/07",
@@ -196,20 +124,6 @@
   }
  ],
  "closings": [
-  {
-   "kind": "closing",
-   "header": "CLOSES 12/06",
-   "url": "https://www.bostonartreview.com/read/arnold-j-kemp-not-one-thing-in-conversation-cierra-michele-peters-issue-17",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-closes-arnold-j-kemp-not-one-thing",
-   "title": "Arnold J. Kemp: Not One Thing",
-   "description": "Aidekman Arts Center, 40 Talbot Ave., Medford READ THE INTERVIEW",
-   "venue": "Tufts University Art Galleries",
-   "location": null,
-   "end": "2026-12-06",
-   "lat": null,
-   "lng": null
-  },
   {
    "kind": "closing",
    "header": "CLOSES 12/12",
