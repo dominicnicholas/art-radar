@@ -101,5 +101,57 @@
   "lat": 42.3389515,
   "lng": -71.0893854,
   "via": "osm"
+ },
+ "1 Faneuil Hall Sq., Boston": {
+  "lat": 42.3600335,
+  "lng": -71.0562341,
+  "via": "osm"
+ },
+ "502c Commonwealth Avenue, Boston": {
+  "lat": 42.3490175,
+  "lng": -71.0963903,
+  "via": "osm"
+ },
+ "100 Studio Way, Devens": null,
+ "York Maine, Address provided upon RSVP": null,
+ "University Hall, University Drive North": null,
+ "40 Rice Street, Providence, RI, 5:00–8:00 PM (Fri.) + 11:00 AM–6:00 PM (Sat.)": null,
+ "18 Mill Lane, Arlington": {
+  "lat": 42.4249803,
+  "lng": -71.1780219,
+  "via": "osm"
+ },
+ "Multiple locations, Rocky Neck, Gloucester": null,
+ "17 Mill Lane, Arlington": {
+  "lat": 42.4249756,
+  "lng": -71.1779534,
+  "via": "osm"
+ },
+ "1386B Beacon Street, Brookline": {
+  "lat": 42.3364199,
+  "lng": -71.1478233,
+  "via": "osm"
+ },
+ "516 East 2nd Street, Boston": null,
+ "2472 South Rd., Marlboro, VT": {
+  "lat": 42.8386724,
+  "lng": -72.7323512,
+  "via": "osm"
+ },
+ "460B Harrison Avenue, Boston": {
+  "lat": 42.338668,
+  "lng": -71.0705214,
+  "via": "osm"
+ },
+ "184 Middle Street, Loft 305, Portland, ME": null,
+ "94 Green Street, Jamaica Plain": {
+  "lat": 42.3114183,
+  "lng": -71.1089062,
+  "via": "osm"
+ },
+ "30 Northey Street, Salem": {
+  "lat": 42.5277533,
+  "lng": -70.8922272,
+  "via": "osm"
  }
 }

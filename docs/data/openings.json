@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T22:50:10.356Z",
- "today": "2026-12-07",
- "through": "2027-01-06",
+ "updated": "2026-12-08T22:45:57.477Z",
+ "today": "2026-12-08",
+ "through": "2027-01-07",
  "openings": [
   {
    "id": "debra-fleury-human",
@@ -46,7 +46,12 @@
    "lat": 42.3374238,
    "lng": -71.0418838,
    "url": "https://artradar.org/exhibition/good-deal",
-   "venueUrl": "https://distillery-gallery.com/"
+   "venueUrl": "https://distillery-gallery.com/",
+   "reception": {
+    "date": "2026-12-12",
+    "time": "7:00–10:00 PM",
+    "url": "https://www.instagram.com/p/DgdKyIsn3Zf/"
+   }
   },
   {
    "id": "curatorial-practices-exhibition-2026",
@@ -122,6 +127,51 @@
    "lng": -71.0645701,
    "url": "https://artradar.org/exhibition/response",
    "venueUrl": "https://www.kingstongallery.com/"
+  },
+  {
+   "id": "red-2027-2",
+   "title": "RED 2027",
+   "opens": "2027-01-07",
+   "closes": "2027-02-19",
+   "venue": "Cambridge Art Association",
+   "neighborhood": "Cambridge",
+   "blurb": "Presented at the Kathryn Schultz Gallery and CAA @ University Place Gallery",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/Screenshot-2026-10-29-at-1.56.18-PM-2.png",
+   "address": "Cambridge Art Association, Lowell Street, Cambridge, MA, USA",
+   "lat": 42.3753439,
+   "lng": -71.13357429999999,
+   "url": "https://artradar.org/exhibition/red-2027-2",
+   "venueUrl": "https://www.cambridgeart.org/"
+  },
+  {
+   "id": "the-texture-of",
+   "title": "The Texture Of",
+   "opens": "2027-01-07",
+   "closes": "2027-03-05",
+   "venue": "FPAC Art Space",
+   "neighborhood": "Seaport",
+   "blurb": "An exhibition exploring texture as a metaphor for human experience.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/image0-scaled.jpeg",
+   "address": "70a Sleeper Street, Boston, MA 02210, USA",
+   "lat": 42.35375090000001,
+   "lng": -71.0482098,
+   "url": "https://artradar.org/exhibition/the-texture-of",
+   "venueUrl": "https://www.fortpointarts.org/programs/fpac-space-at-the-envoy-hotel/"
+  },
+  {
+   "id": "the-seven-beggars-by-way-of-possibility",
+   "title": "The Seven Beggars: By Way of Possibility",
+   "opens": "2027-01-07",
+   "closes": "2027-01-31",
+   "venue": "ShowUp",
+   "neighborhood": "South End",
+   "blurb": "This show features artworks responding to an 18th-century Hasidic tale.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/JEllse-SB1-scaled.jpeg",
+   "address": "524b Harrison Avenue, Boston, MA 02118, USA",
+   "lat": 42.341633,
+   "lng": -71.06644179999999,
+   "url": "https://artradar.org/exhibition/the-seven-beggars-by-way-of-possibility",
+   "venueUrl": "https://www.showupinc.org/"
   }
  ]
 }

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:opening-debra-fleury-human@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -26,7 +26,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-glancing-back-fifty-years-murray-dewart@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -40,22 +40,21 @@ URL:https://artradar.org/exhibition/glancing-back-fifty-years-murray-dewart
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:opening-good-deal@boston-art-map
-DTSTAMP:20261207T225010Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Opens: Good Deal (Distillery Gallery)
+UID:reception-good-deal@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T000000Z
+DTEND:20261213T030000Z
+SUMMARY:Opening reception: Good Deal (Distillery Gallery)
 LOCATION:516 E 2nd St\, Boston\, MA 02127
 DESCRIPTION:A group exhibition organized by local artist collective\, Copen
  ger.\nOn view through 2027-01-31\nhttps://artradar.org/exhibition/good-dea
  l
-URL:https://artradar.org/exhibition/good-deal
+URL:https://www.instagram.com/p/DgdKyIsn3Zf/
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-curatorial-practices-exhibition-2026@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -69,7 +68,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -82,7 +81,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -95,7 +94,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -108,7 +107,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -120,56 +119,50 @@ URL:https://artradar.org/exhibition/response
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-07-social-emergency-response-center@boston-art-map
-DTSTAMP:20261207T225010Z
-DTSTART:20261207T220000Z
-DTEND:20261208T010000Z
-SUMMARY:Pop-Up Activation: Social Emergency Response Center
-LOCATION:Coop Social Club\, 98A Green St.\, Jamaica Plain
-DESCRIPTION:Created by the Design Studio for Social Intervention in 2017\, 
- Social Emergency Response Centers are temporary pop-up spaces that help us
-  move from rage and despair into collective\, radical action.\nPresented b
- y Cultural Equity Incubator\nhttps://partiful.com/e/zh3i7zHtOjcW7z5YD0r0\n
- From Boston Art Review’s Weekly Happenings
-URL:https://partiful.com/e/zh3i7zHtOjcW7z5YD0r0
-CATEGORIES:Pop-Up Activation
+UID:opening-red-2027-2@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Opens: RED 2027 (Cambridge Art Association)
+LOCATION:Cambridge Art Association\, Lowell Street\, Cambridge\, MA
+DESCRIPTION:Presented at the Kathryn Schultz Gallery and CAA @ University P
+ lace Gallery\nOn view through 2027-02-19\nhttps://artradar.org/exhibition/
+ red-2027-2
+URL:https://artradar.org/exhibition/red-2027-2
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-07-joshua-meyer@boston-art-map
-DTSTAMP:20261207T225010Z
-DTSTART:20261207T233000Z
-DTEND:20261208T010000Z
-SUMMARY:Artist Talk: Joshua Meyer
-LOCATION:Barker Center\, 12 Quincy St.\, Cambridge
-DESCRIPTION:Meyer will be joined in conversation by Pulitzer Prize-winning 
- art critic Sebastian Smee to discuss his painting series "Eight Approaches
- "\nPresented by Harvard Public Culture Project and Harvard Office of the P
- resident\nhttps://artsandhumanities.fas.harvard.edu/event/waiting-light-da
- rk-art-and-spirituality-hope-dark-times?occ_id=0\nFrom Boston Art Review
- ’s Weekly Happenings
-URL:https://artsandhumanities.fas.harvard.edu/event/waiting-light-dark-art-
- and-spirituality-hope-dark-times?occ_id=0
-CATEGORIES:Artist Talk
+UID:opening-the-texture-of@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Opens: The Texture Of (FPAC Art Space)
+LOCATION:70a Sleeper Street\, Boston\, MA 02210
+DESCRIPTION:An exhibition exploring texture as a metaphor for human experi
+ ence.\nOn view through 2027-03-05\nhttps://artradar.org/exhibition/the-tex
+ ture-of
+URL:https://artradar.org/exhibition/the-texture-of
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-07-form-or-function-@boston-art-map
-DTSTAMP:20261207T225010Z
-DTSTART:20261208T000000Z
-DTEND:20261208T010000Z
-SUMMARY:Picture + Panel: Form or Function?
-LOCATION:Boston Figurative Arts Center\, 285 Washington St.\, Somerville
-DESCRIPTION:This month\, Picture + Panel follows and breaks the rules behin
- d the comics form with Andy Hartzell and Matt Madden. Moderated by Emmy Wa
- ldman\nPresented by Boston Comic Arts Foundation\nhttps://www.bostoncomica
- rts.org/event-details/picture-panel-form-or-function\nFrom Boston Art Revi
- ew’s Weekly Happenings
-URL:https://www.bostoncomicarts.org/event-details/picture-panel-form-or-fun
- ction
-CATEGORIES:Picture + Panel
+UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Opens: The Seven Beggars: By Way of Possibility (ShowUp)
+LOCATION:524b Harrison Avenue\, Boston\, MA 02118
+DESCRIPTION:This show features artworks responding to an 18th-century Hasid
+ ic tale.\nOn view through 2027-01-31\nhttps://artradar.org/exhibition/the-
+ seven-beggars-by-way-of-possibility
+URL:https://artradar.org/exhibition/the-seven-beggars-by-way-of-possibility
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-08-what-we-build-must-stay@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART:20261208T143000Z
 DTEND:20261208T210000Z
 SUMMARY:Creative Space Summit: What We Build Must Stay
@@ -186,9 +179,23 @@ URL:https://bostonarts.org/event/a-creative-space-summit-what-we-build-must
 CATEGORIES:Creative Space Summit
 END:VEVENT
 BEGIN:VEVENT
+UID:bar-2026-12-08-learn-about-public-art-coming-to-your-neighborhood@bosto
+ n-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261208T213000Z
+DTEND:20261208T233000Z
+SUMMARY:Meeting: Learn About Public Art Coming to Your Neighborhood
+LOCATION:Online
+DESCRIPTION:Featuring projects coming to Fenway-Kenmore and Downtown Boston
+ \nPresented by the City of Boston Arts and Culture\nhttps://www.boston.gov
+ /public-notices/16688966\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.boston.gov/public-notices/16688966
+CATEGORIES:Meeting
+END:VEVENT
+BEGIN:VEVENT
 UID:bar-2026-12-08--every-day-people-chelsea-in-the-1970s-and-1980s-@boston
  -art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART:20261208T220000Z
 DTEND:20261209T000000Z
 SUMMARY:Opening Reception: "Every Day People—Chelsea in the 1970s and 198
@@ -202,7 +209,7 @@ CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-08--feeling-right-in-everyday-life-@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART:20261208T233000Z
 DTEND:20261209T013000Z
 SUMMARY:Opening Reception: "Feeling Right in Everyday Life"
@@ -219,8 +226,484 @@ URL:https://secure.qgiv.com/for/blackhistoryinactionforcambridgeport/event/
 CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
+UID:bar-2026-12-08-precedented-times-the-fugitive-slave-act-ice-justice-tod
+ ay@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:Panel + Projection: Precedented Times—the Fugitive Slave Act\, Ic
+ e + Justice Today
+LOCATION:Faneuil Hall\, 1 Faneuil Hall Sq.
+DESCRIPTION:Featuring Paula Austin\, FuQuan McGee\, Gladys Vega\, and Rever
+ end Willie Bodrick II\, and moderated by Amanda Shea. Audience members wil
+ l be invited to digitally submit questions and reflections\, which will be
+  projected onto the exterior of Faneuil Hall following the discussion.\nPr
+ esented by the Silence Dogood Project\nhttps://www.eventbrite.com/e/preced
+ ented-times-the-fugitive-slave-act-ice-and-justice-today-tickets-200509567
+ 7146?aff=oddtdtcreator&keep_tld=true\nFrom Boston Art Review’s Weekly Ha
+ ppenings
+URL:https://www.eventbrite.com/e/precedented-times-the-fugitive-slave-act-i
+ ce-and-justice-today-tickets-2005095677146?aff=oddtdtcreator&keep_tld=true
+CATEGORIES:Panel + Projection
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-09--an-introduction-to-van-l-v-@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261209T210000Z
+DTEND:20261209T230000Z
+SUMMARY:Tour: "An Introduction to Van Lévé
+LOCATION:102 Mount Auburn St.\, Cambridge
+DESCRIPTION:Led by Professor Cécile Fromont\nPresented by Hutchins Center 
+ for African and African American Research\nhttps://lockegallery.fas.harvar
+ d.edu/event/faculty-directors-tour-professor-cecile-fromont?occ_id=0\nFrom
+  Boston Art Review’s Weekly Happenings
+URL:https://lockegallery.fas.harvard.edu/event/faculty-directors-tour-profe
+ ssor-cecile-fromont?occ_id=0
+CATEGORIES:Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-09-artadia-boston@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261209T230000Z
+DTEND:20261210T010000Z
+SUMMARY:Presentation + Conversation: Artadia Boston
+LOCATION:24 Quincy St.\, Cambridge
+DESCRIPTION:Celebrate Artadia Boston's recently announced 2026 awardees: Ca
+ thy Della Lucia\, Harry Gould Harvey IV\, and Eric Rannestad\nPresented by
+  Carpenter Center for the Visual Arts\nhttps://carpenter.center/programs/a
+ rtadia\nFrom Boston Art Review’s Weekly Happenings
+URL:https://carpenter.center/programs/artadia
+CATEGORIES:Presentation + Conversation
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-09-adaptation-response@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261209T230000Z
+DTEND:20261210T010000Z
+SUMMARY:Screening: Adaptation + Response
+LOCATION:MIT Welcome Center\, 292 Main St.\, Cambridge
+DESCRIPTION:Short films created by CCTV's Youth Media Artists\nPresented by
+  Cambridge Community Television\nhttps://secure.cctvcambridge.org/nx/porta
+ l/neonevents/events?path=%2Fportal%2Fevents%2F64884\nFrom Boston Art Revie
+ w’s Weekly Happenings
+URL:https://secure.cctvcambridge.org/nx/portal/neonevents/events?path=%2Fpo
+ rtal%2Fevents%2F64884
+CATEGORIES:Screening
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-ceramics-program-show-sale@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Art Market: Ceramics Program Show + Sale
+LOCATION:224 Western Ave.\, Allston
+DESCRIPTION:A four-day exhibition and sale featuring thousands of pieces of
+  original ceramic artwork by instructors\, staff\, and participants in cla
+ sses at the Ceramics Program\, Office for the Arts at Harvard\nPresented b
+ y Ceramics Program\, Office for the Arts at Harvard\nHours: 10:00 AM–7:0
+ 0 PM\nhttps://ofa.fas.harvard.edu/ceramics/show-and-sale\nFrom Boston Art 
+ Review’s Weekly Happenings
+URL:https://ofa.fas.harvard.edu/ceramics/show-and-sale
+CATEGORIES:Art Market
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-the-grand-procession@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261210T193000Z
+DTEND:20261210T210000Z
+SUMMARY:Performance + Installation: The Grand Procession
+LOCATION:University Hall Gallery\, 100 Morrissey Blvd.
+DESCRIPTION:A parade\, celebration\, and participant-activated performance 
+ culminating in an installation at Lan Tuazon's "Matters of Consequence"\nP
+ resented by University Hall Gallery at UMass Boston and the Boston Public 
+ Art Triennial\nhttps://www.instagram.com/p/Dgf4G0EoFud/?img_index=1\nFrom 
+ Boston Art Review’s Weekly Happenings
+URL:https://www.instagram.com/p/Dgf4G0EoFud/?img_index=1
+CATEGORIES:Performance + Installation
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10--mountain-photographs-@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+SUMMARY:Opening Reception: "Mountain Photographs"
+LOCATION:502c Commonwealth Ave.
+DESCRIPTION:Featuring works by Bradford Washburn\nPresented by Panopticon G
+ allery\nhttps://www.panopticongallery.com/upcoming-bradford-washburn-mount
+ ain-photographs\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.panopticongallery.com/upcoming-bradford-washburn-mountain-p
+ hotographs
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-carolyn-wirth@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261210T233000Z
+DTEND:20261211T010000Z
+SUMMARY:Artist Talk: Carolyn Wirth
+LOCATION:162 Mass. Ave. #1\, Medford
+DESCRIPTION:In conjunction with "The Art of Aging"\nPresented by Arts Colla
+ borative Medford\nhttps://www.instagram.com/p/Dfqbp6Pl6LY/\nFrom Boston Ar
+ t Review’s Weekly Happenings
+URL:https://www.instagram.com/p/Dfqbp6Pl6LY/
+CATEGORIES:Artist Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-exodus@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261210T233000Z
+DTEND:20261211T030000Z
+SUMMARY:Live Recording: Exodus
+LOCATION:New England Studios\, 100 Studio Way\, Devens
+DESCRIPTION:Presented by T O M I\nhttps://www.eventbrite.com/e/exodus-speci
+ al-album-live-recording-tickets-2003175548991?aff=oddtdtcreator\nFrom Bost
+ on Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/exodus-special-album-live-recording-ticket
+ s-2003175548991?aff=oddtdtcreator
+CATEGORIES:Live Recording
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-yinka-shonibare@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261211T000000Z
+DTEND:20261211T010000Z
+SUMMARY:Artist Talk: Yinka Shonibare
+LOCATION:Online
+DESCRIPTION:In conjunction with "Yinka Shonibare: Sanctuary"\nPresented by 
+ the Rose Art Museum at Brandeis University\nhttps://brandeis.zoom.us/webin
+ ar/register/WN_R4auQDwCSfOuCg7fLpQ20A#/registration\nFrom Boston Art Revie
+ w’s Weekly Happenings
+URL:https://brandeis.zoom.us/webinar/register/WN_R4auQDwCSfOuCg7fLpQ20A#/re
+ gistration
+CATEGORIES:Artist Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-10-filmmaker-mixer@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261211T000000Z
+DTEND:20261211T020000Z
+SUMMARY:Event: Filmmaker Mixer
+LOCATION:Bow Market\, 1 Bow Mkt. Way #23\, Somerville
+DESCRIPTION:Celebrate the filmmakers of "Pearls of Absurdism\," a short-fil
+ m program block of Finding Bright Film Festival\nPresented by Finding Brig
+ ht Film Festival\nhttps://www.zeffy.com/en-US/ticketing/micro-cinema-filmm
+ aker-mixer?utm_medium=social&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9p
+ ZA85MzY2MTk3NDMzOTI0NTkAAafJTOjad_4PW4UVBwvVTEA9X0ou-au_m9y3emX3FBdT98oBnK
+ 12bx7WHeIMBw_aem_nZ2ujyJv59-Ygdzf7DZmAw\nFrom Boston Art Review’s Weekly
+  Happenings
+URL:https://www.zeffy.com/en-US/ticketing/micro-cinema-filmmaker-mixer?utm_
+ medium=social&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDM
+ zOTI0NTkAAafJTOjad_4PW4UVBwvVTEA9X0ou-au_m9y3emX3FBdT98oBnK12bx7WHeIMBw_ae
+ m_nZ2ujyJv59-Ygdzf7DZmAw
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-11-public-plein-air-painting@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261211T140000Z
+DTEND:20261211T170000Z
+SUMMARY:Painting Session: Public Plein Air Painting
+LOCATION:York Maine\, Address provided upon RSVP
+DESCRIPTION:Facilitated by Drew DiPasquale\nPresented by Surf Point\nhttps:
+ //www.surfpoint.me/event-list/plein-air-drew-dipasquale\nFrom Boston Art R
+ eview’s Weekly Happenings
+URL:https://www.surfpoint.me/event-list/plein-air-drew-dipasquale
+CATEGORIES:Painting Session
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-11-lan-tuazon-crystal-bi@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261211T193000Z
+DTEND:20261211T210000Z
+SUMMARY:Panel: Lan Tuazon + Crystal Bi
+LOCATION:University Hall\, University Drive North
+DESCRIPTION:Moderated by John Tyson\, the discussion will focus on the arti
+ sts’ approaches to community building\, public intervention in social sp
+ aces\, and the state of public contemporary art and culture.\nPresented by
+  the Boston Public Art Triennial\nhttps://www.thetriennial.org/events/pane
+ l-discussion-lan-tuazon-crystal-bi\nFrom Boston Art Review’s Weekly Happ
+ enings
+URL:https://www.thetriennial.org/events/panel-discussion-lan-tuazon-crystal
+ -bi
+CATEGORIES:Panel
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-11--mycorrhiza-unseen-connections-@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261211T223000Z
+DTEND:20261212T003000Z
+SUMMARY:Opening Reception: "Mycorrhiza: Unseen Connections"
+LOCATION:0 Harvard St.\, Cambridge
+DESCRIPTION:The KiOSK's first-ever seasonal residency program. Entifan Serr
+ ano will perform with her band\nPresented by Cambridge KiOSK\nhttps://camb
+ ridgekiosk.org/events/winter-season-opening-reception/\nFrom Boston Art Re
+ view’s Weekly Happenings
+URL:https://cambridgekiosk.org/events/winter-season-opening-reception/
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-11-the-inevitable-return-exploding-plastic-revisited@boston
+ -art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T000000Z
+DTEND:20261212T040000Z
+SUMMARY:Performance + Installation: The Inevitable Return—Exploding Plast
+ ic Revisited
+LOCATION:25 Harbor Shore Dr.
+DESCRIPTION:In conjunction with "90 YEARS"\nPresented by the Institute of C
+ ontemporary Art / Boston\nhttps://www.icaboston.org/events/the-inevitable-
+ return-exploding-plastic-revisited/\nFrom Boston Art Review’s Weekly Hap
+ penings
+URL:https://www.icaboston.org/events/the-inevitable-return-exploding-plasti
+ c-revisited/
+CATEGORIES:Performance + Installation
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-11-dwri-letterpress@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Open House: Dwri Letterpress
+LOCATION:40 Rice St.\, Providence\, RI\, 5:00–8:00 PM (Fri.) + 11:00 AM
+ –6:00 PM (Sat.)
+DESCRIPTION:Prints\, cards\, calendars\, a tattoo pop-up\, and more\nPresen
+ ted by DWRI Letterpress\nhttps://www.instagram.com/p/DgqHhWcqsxK/?hl=en\nF
+ rom Boston Art Review’s Weekly Happenings
+URL:https://www.instagram.com/p/DgqHhWcqsxK/?hl=en
+CATEGORIES:Open House
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-cultural-survival-bazaar@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Market: Cultural Survival Bazaar
+LOCATION:BCA Cyclorama\, 539 Tremont St.
+DESCRIPTION:This vibrant marketplace connects visitors directly with Indige
+ nous artists from five continents\, offering an immersive experience fille
+ d with museum-quality crafts\, cultural foods\, and live musical performan
+ ces.\nPresented by Boston Center for the Arts\nHours: 10:00 AM–6:00 PM\n
+ https://www.bazaar.culturalsurvival.org/boston\nFrom Boston Art Review’s
+  Weekly Happenings
+URL:https://www.bazaar.culturalsurvival.org/boston
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-winter-makers-market@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Market: Winter Makers Market
+LOCATION:263 Pearl St.\, Cambridge
+DESCRIPTION:Small works\, including ceramics\, jewelry\, paintings\, prints
+ \, stickers\, and photographs\, by seven Gallery 263 alum\nPresented by Ga
+ llery 263\nHours: 12:00–4:00 PM\nhttps://www.eventbrite.com/e/winter-mak
+ ers-market-tickets-2006038625530?utm_content=attendeeshare&utm_term=es1-li
+ sting-c&aff=ebdsshcopyurl\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/winter-makers-market-tickets-2006038625530
+ ?utm_content=attendeeshare&utm_term=es1-listing-c&aff=ebdsshcopyurl
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-holiday-walk@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
+SUMMARY:Event: Holiday Walk
+LOCATION:Multiple locations\, Rocky Neck\, Gloucester
+DESCRIPTION:Presented by Rocky Neck Art Colony\nhttps://www.rockyneckartcol
+ ony.org/program-events/calendar/rocky-neck-holiday-art-walk\nFrom Boston A
+ rt Review’s Weekly Happenings
+URL:https://www.rockyneckartcolony.org/program-events/calendar/rocky-neck-h
+ oliday-art-walk
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-forum-for-us@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Conversation: Forum for Us
+LOCATION:1463 Dorchester Ave.\, Dorchester
+DESCRIPTION:A gathering of families\, organizers\, artists\, and youth lead
+ ers for an intergenerational conversation on social and political topics\n
+ Presented by JustBook-ish\nhttps://oldschwambmill.org/events/\nFrom Boston
+  Art Review’s Weekly Happenings
+URL:https://oldschwambmill.org/events/
+CATEGORIES:Conversation
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-old-schwamb-mill@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T190000Z
+DTEND:20261212T200000Z
+SUMMARY:Behind-the-Scenes Tour: Old Schwamb Mill
+LOCATION:17 Mill Lane\, Arlington
+DESCRIPTION:A special basement tour exploring parts of the Mill that are no
+ t typically included in its regular visitor experience\nPresented by Old S
+ chwamb Mill\nhttps://oldschwambmill.org/events/\nFrom Boston Art Review’
+ s Weekly Happenings
+URL:https://oldschwambmill.org/events/
+CATEGORIES:Behind-the-Scenes Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12--glancing-back-fifty-years-human-@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Opening Reception: "Glancing Back Fifty Years" + "Human"
+LOCATION:486 Harrison Ave.
+DESCRIPTION:Featuring works by Murray Dewart and Debra Fleury\nPresented by
+  Boston Sculptors Gallery\nhttps://www.bostonsculptors.com\nFrom Boston Ar
+ t Review’s Weekly Happenings
+URL:https://www.bostonsculptors.com
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-jewelry-show@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261212T220000Z
+DTEND:20261213T020000Z
+SUMMARY:Event: Jewelry Show
+LOCATION:1386B Beacon St.\, Brookline
+DESCRIPTION:Featuring a collection of works by New York–based jewelry art
+ ist and designer Olga Beolli\nPresented by Diana Stelin Gallery\nhttps://w
+ ww.instagram.com/p/DgapVXSjT3O/\nFrom Boston Art Review’s Weekly Happeni
+ ngs
+URL:https://www.instagram.com/p/DgapVXSjT3O/
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-barn-solstice@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Event: Barn Solstice
+LOCATION:18 Mill Lane\, Arlington
+DESCRIPTION:Featuring a reading by Nina MacLaughlin from her essay "Winter 
+ Solstice" and music by Layperson\nPresented by the Barn at Schwamb Mill\nh
+ ttps://www.instagram.com/p/DfZ4QrJkbPm/?img_index=4\nFrom Boston Art Revie
+ w’s Weekly Happenings
+URL:https://www.instagram.com/p/DfZ4QrJkbPm/?img_index=4
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-12-pushovers-mantilla-mela-reichman@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Performance: Pushovers + Mantilla/Mela/Reichman
+LOCATION:170 Beacon St.
+DESCRIPTION:An evening of experimental music and improvisation featuring se
+ ts\nPresented by Non-Event and Goethe-Institut Boston\nhttps://www.noneven
+ t.org/concerts/2026-12-12-26-pushovers-mantilla-mela-reichman\nFrom Boston
+  Art Review’s Weekly Happenings
+URL:https://www.nonevent.org/concerts/2026-12-12-26-pushovers-mantilla-mela
+ -reichman
+CATEGORIES:Performance
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-13-ayla-tanurhan@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Curator Talk: Ayla Tanurhan
+LOCATION:59 Wareham St.
+DESCRIPTION:In conjunction with "MiJung Yun: Gestural Healing\, Rupture and
+  Repair"\nPresented by Project Hustle\nhttps://projecthustleboston.org\nFr
+ om Boston Art Review’s Weekly Happenings
+URL:https://projecthustleboston.org
+CATEGORIES:Curator Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-13-glotech-cantana@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T170000Z
+DTEND:20261213T180000Z
+SUMMARY:Performance: Glotech Cantana
+LOCATION:Marlboro Music\, 2472 South Rd.\, Marlboro\, VT
+DESCRIPTION:Created by Amy Beecher\, with choreography by Tess Dworman and 
+ music by Ryan Gamblin\nPresented by Brattle Museum & Art Center\nhttps://w
+ ww.brattleboromuseum.org/event/glotech-cantata-a-performance-of-images/\nF
+ rom Boston Art Review’s Weekly Happenings
+URL:https://www.brattleboromuseum.org/event/glotech-cantata-a-performance-o
+ f-images/
+CATEGORIES:Performance
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-13-michele-lander-feinberg@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Artist Talk: Michele Lander Feinberg
+LOCATION:460B Harrison Ave.
+DESCRIPTION:In conjunction with "Art of Becoming"\nPresented by Galatea Fin
+ e Art\nhttps://joyraft.com/event/artist-talk-art-of-becoming-boston-104844
+ 1\nFrom Boston Art Review’s Weekly Happenings
+URL:https://joyraft.com/event/artist-talk-art-of-becoming-boston-1048441
+CATEGORIES:Artist Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-14-annual-photobook-auction@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261214T220000Z
+DTEND:20261215T010000Z
+SUMMARY:Event: Annual Photobook Auction
+LOCATION:MassArt DMC Atrium\, 621 Huntington Ave.
+DESCRIPTION:Presented by Massachusetts College of Art and Design\nhttps://p
+ rojecthustleboston.org\nFrom Boston Art Review’s Weekly Happenings
+URL:https://projecthustleboston.org
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-15-jocelyn-lee@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261215T223000Z
+DTEND:20261216T000000Z
+SUMMARY:Artist Talk: Jocelyn Lee
+LOCATION:184 Middle St.\, Loft 305\, Portland\, ME
+DESCRIPTION:Joined by Jorge S. Arango\nPresented by the Docent's Collection
+ \nhttps://www.eventbrite.com/e/jocelyn-lee-lens-on-life-tickets-2005313023
+ 234?aff=oddtdtcreator\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/jocelyn-lee-lens-on-life-tickets-200531302
+ 3234?aff=oddtdtcreator
+CATEGORIES:Artist Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-15-budgeting-financial-tracking-for-artists@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:Workshop: Budgeting + Financial Tracking for Artists
+LOCATION:94 Green St.\, Jamaica Plain
+DESCRIPTION:Led by J. Cottle\nPresented by Arts Action Consortium\nhttps://
+ www.eventbrite.com/e/skill-clinics-101-budget-budget-tracking-tickets-2003
+ 943524025\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/skill-clinics-101-budget-budget-tracking-t
+ ickets-2003943524025
+CATEGORIES:Workshop
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-15-closing-reception-community-dinner@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART:20261215T230000Z
+DTEND:20261216T020000Z
+SUMMARY:Reception: Closing Reception + Community Dinner
+LOCATION:30 Northey St.\, Salem
+DESCRIPTION:Celebrate the closing of "The Course of Liberty" by Jeremy Denn
+ is and the first year of Airtight Garage\nPresented by Airtight Garage\nht
+ tps://www.instagram.com/p/DgI_a0GhH00/\nFrom Boston Art Review’s Weekly 
+ Happenings
+URL:https://www.instagram.com/p/DgI_a0GhH00/
+CATEGORIES:Reception
+END:VEVENT
+BEGIN:VEVENT
 UID:bar-closes-where-s-boston-50-years-later@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -234,24 +717,68 @@ URL:https://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-
 CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-call-open-call-triennial-s-public-art-accelerator@boston-art-map
-DTSTAMP:20261207T225010Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:bar-closes-knowledge-is-myth-chimeric-continuities@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
-SUMMARY:Deadline: Open Call: Triennial's Public Art Accelerator
-DESCRIPTION:The Triennial’s Public Art Accelerator returns with an open c
- all for three experienced Greater Boston–based artists to be part of Coh
- ort Ten of the Accelerator and the next Triennial in 2028. Workshops will 
- run from March 2027 through June 2027 and will culminate in the inclusion 
- of artist-driven proposals within the Triennial 2028 exhibition\, set to o
- pen May 2028.\nhttps://www.thetriennial.org/accelerator
-URL:https://www.thetriennial.org/accelerator
+SUMMARY:Last day: Knowledge is Myth: Chimeric Continuities (Carpenter Cente
+ r for the Visual Arts)
+LOCATION:24 Quincy St.\, Cambridge
+DESCRIPTION:Featuring works by Enzo Camacho & Ami Lien\, Candice Lin\, Cole
+  Lu\, and AYDO (Ayoung Yu & Nicholas Oh)\nhttps://carpenter.center/exhibit
+ ions/knowledge-is-myth-chimeric-continuities
+URL:https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continu
+ ities
+CATEGORIES:Closing
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-closes-brooke-stewart-scoreboard@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Last day: Brooke Stewart: Scoreboard (Praise Shadows Art Gallery)
+LOCATION:129 Kingston St.\, Boston
+DESCRIPTION:https://carpenter.center/exhibitions/knowledge-is-myth-chimeric
+ -continuities
+URL:https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continu
+ ities
+CATEGORIES:Closing
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-call-open-call-concert-zine-project@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Deadline: Open Call: Concert Zine Project
+DESCRIPTION:Castle of our Skins (COOS) is seeking one to three BIPOC visual
+  artists to contribute artwork to a series of concert zines accompanying t
+ hree upcoming performances. Selected artists will collaborate with COOS's 
+ artistic team and graphic designer to develop a cohesive visual identity f
+ or each zine through original artwork that responds to the themes\, ideas\
+ , and music of the concert.\nhttps://www.castleskins.org/opportunities
+URL:https://www.castleskins.org/opportunities
+CATEGORIES:Open call
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
+DTSTAMP:20261208T224557Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Deadline: Open Call: Greenhut Artist Residency
+DESCRIPTION:Greenhut invites artists to submit to its two residencies: the 
+ Emerging Artist Residency program and the Time and Space program. Both beg
+ in in early spring and end in late fall\, and each concludes with an Open 
+ Studios and exhibition.\nhttps://www.greenhutresidency.org/residency-2027
+URL:https://www.greenhutresidency.org/residency-2027
 CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261207T225010Z
+DTSTAMP:20261208T224557Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
