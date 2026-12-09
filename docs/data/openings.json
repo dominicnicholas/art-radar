@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T01:15:18.561Z",
- "today": "2026-12-08",
- "through": "2027-01-07",
+ "updated": "2026-12-09T22:45:19.154Z",
+ "today": "2026-12-09",
+ "through": "2027-01-08",
  "openings": [
   {
    "id": "debra-fleury-human",
@@ -172,6 +172,21 @@
    "lng": -71.06644179999999,
    "url": "https://artradar.org/exhibition/the-seven-beggars-by-way-of-possibility",
    "venueUrl": "https://www.showupinc.org/"
+  },
+  {
+   "id": "chromatica",
+   "title": "Meeting Point",
+   "opens": "2027-01-08",
+   "closes": "2027-03-14",
+   "venue": "Leica Store & Gallery Boston",
+   "neighborhood": "Back Bay",
+   "blurb": "Color, light, and place transform in Teresa Freitas' vibrant scenes.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/09/ColourMatters1_0.jpg.webp",
+   "address": "74 Arlington Street, Boston, MA 02116, USA",
+   "lat": 42.3505111,
+   "lng": -71.0698345,
+   "url": "https://artradar.org/exhibition/chromatica",
+   "venueUrl": "https://leicacamerausa.com/pages/world-of-leica/leica-store-boston.html"
   }
  ]
 }
