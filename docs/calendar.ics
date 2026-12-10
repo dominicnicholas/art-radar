@@ -11,37 +11,8 @@ X-WR-CALDESC:Openings from Boston Art Radar and events from Boston Art Revi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:opening-debra-fleury-human@boston-art-map
-DTSTAMP:20261209T224519Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-SUMMARY:Opens: Debra Fleury: Human (Boston Sculptors Gallery)
-LOCATION:486 Harrison Avenue\, Boston\, MA
-DESCRIPTION:Exploring human difference\, similarity\, and energy through ab
- straction.\nOn view through 2027-01-24\nhttps://artradar.org/exhibition/de
- bra-fleury-human
-URL:https://artradar.org/exhibition/debra-fleury-human
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
-UID:opening-glancing-back-fifty-years-murray-dewart@boston-art-map
-DTSTAMP:20261209T224519Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-SUMMARY:Opens: Glancing Back Fifty Years: Murray Dewart (Boston Sculptors G
- allery)
-LOCATION:486 Harrison Avenue\, Boston\, MA
-DESCRIPTION:50 years of works in wood\, bronze\, steel and aluminum.\nOn vi
- ew through 2027-01-24\nhttps://artradar.org/exhibition/glancing-back-fifty
- -years-murray-dewart
-URL:https://artradar.org/exhibition/glancing-back-fifty-years-murray-dewart
-CATEGORIES:Opening
-END:VEVENT
-BEGIN:VEVENT
 UID:reception-good-deal@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:Opening reception: Good Deal (Distillery Gallery)
@@ -54,7 +25,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-curatorial-practices-exhibition-2026@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -68,7 +39,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -81,7 +52,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -94,7 +65,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -107,7 +78,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -120,7 +91,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-red-2027-2@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -134,7 +105,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-texture-of@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -148,7 +119,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -162,7 +133,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-chromatica@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -175,52 +146,61 @@ URL:https://artradar.org/exhibition/chromatica
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-09--an-introduction-to-van-l-v-@boston-art-map
-DTSTAMP:20261209T224519Z
-DTSTART:20261209T210000Z
-DTEND:20261209T230000Z
-SUMMARY:Tour: "An Introduction to Van Lévé
-LOCATION:102 Mount Auburn St.\, Cambridge
-DESCRIPTION:Led by Professor Cécile Fromont\nPresented by Hutchins Center 
- for African and African American Research\nhttps://lockegallery.fas.harvar
- d.edu/event/faculty-directors-tour-professor-cecile-fromont?occ_id=0\nFrom
-  Boston Art Review’s Weekly Happenings
-URL:https://lockegallery.fas.harvard.edu/event/faculty-directors-tour-profe
- ssor-cecile-fromont?occ_id=0
-CATEGORIES:Tour
+UID:opening-between-here-there@boston-art-map
+DTSTAMP:20261210T230133Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Between Here + There (Arlington Center for the Arts)
+LOCATION:Arlington Center for the Arts\, Academy Street\, Arlington\, MA
+DESCRIPTION:A collaborative\, regional art exhibition exploring the fives s
+ enses!\nOn view through 2027-03-07\nhttps://artradar.org/exhibition/betwee
+ n-here-there
+URL:https://artradar.org/exhibition/between-here-there
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-09-artadia-boston@boston-art-map
-DTSTAMP:20261209T224519Z
-DTSTART:20261209T230000Z
-DTEND:20261210T010000Z
-SUMMARY:Presentation + Conversation: Artadia Boston
-LOCATION:24 Quincy St.\, Cambridge
-DESCRIPTION:Celebrate Artadia Boston's recently announced 2026 awardees: Ca
- thy Della Lucia\, Harry Gould Harvey IV\, and Eric Rannestad\nPresented by
-  Carpenter Center for the Visual Arts\nhttps://carpenter.center/programs/a
- rtadia\nFrom Boston Art Review’s Weekly Happenings
-URL:https://carpenter.center/programs/artadia
-CATEGORIES:Presentation + Conversation
+UID:opening-all-members-show-2027@boston-art-map
+DTSTAMP:20261210T230133Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Opens: All Members Show 2027 (Copley Society of Art)
+LOCATION:158 Newbury Street\, Boston\, MA
+DESCRIPTION:On view through 2027-02-07\nhttps://artradar.org/exhibition/all
+ -members-show-2027
+URL:https://artradar.org/exhibition/all-members-show-2027
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-09-adaptation-response@boston-art-map
-DTSTAMP:20261209T224519Z
-DTSTART:20261209T230000Z
-DTEND:20261210T010000Z
-SUMMARY:Screening: Adaptation + Response
-LOCATION:MIT Welcome Center\, 292 Main St.\, Cambridge
-DESCRIPTION:Short films created by CCTV's Youth Media Artists\nPresented by
-  Cambridge Community Television\nhttps://secure.cctvcambridge.org/nx/porta
- l/neonevents/events?path=%2Fportal%2Fevents%2F64884\nFrom Boston Art Revie
- w’s Weekly Happenings
-URL:https://secure.cctvcambridge.org/nx/portal/neonevents/events?path=%2Fpo
- rtal%2Fevents%2F64884
-CATEGORIES:Screening
+UID:opening-return-renewal@boston-art-map
+DTSTAMP:20261210T230133Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Return & Renewal (Pucker Gallery)
+LOCATION:240 Newbury Street 3rd floor\, Boston\, MA 02116
+DESCRIPTION:New mobiles and kinetic sculptures by Mark Davis.\nOn view thro
+ ugh 2027-02-28\nhttps://artradar.org/exhibition/return-renewal
+URL:https://artradar.org/exhibition/return-renewal
+CATEGORIES:Opening
+END:VEVENT
+BEGIN:VEVENT
+UID:opening-the-whisper-of-nature@boston-art-map
+DTSTAMP:20261210T230133Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Opens: The Whisper of Nature (Pucker Gallery)
+LOCATION:240 Newbury Street 3rd floor\, Boston\, MA 02116
+DESCRIPTION:New oil paintings and pastel drawings by Jim Schantz.\nOn view 
+ through 2027-02-28\nhttps://artradar.org/exhibition/the-whisper-of-nature
+URL:https://artradar.org/exhibition/the-whisper-of-nature
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-ceramics-program-show-sale@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -237,7 +217,7 @@ CATEGORIES:Art Market
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-the-grand-procession@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261210T193000Z
 DTEND:20261210T210000Z
 SUMMARY:Performance + Installation: The Grand Procession
@@ -252,7 +232,7 @@ CATEGORIES:Performance + Installation
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10--mountain-photographs-@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261210T230000Z
 DTEND:20261211T010000Z
 SUMMARY:Opening Reception: "Mountain Photographs"
@@ -266,7 +246,7 @@ CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-carolyn-wirth@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261210T233000Z
 DTEND:20261211T010000Z
 SUMMARY:Artist Talk: Carolyn Wirth
@@ -279,7 +259,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-exodus@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261210T233000Z
 DTEND:20261211T030000Z
 SUMMARY:Live Recording: Exodus
@@ -293,7 +273,7 @@ CATEGORIES:Live Recording
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-yinka-shonibare@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261211T000000Z
 DTEND:20261211T010000Z
 SUMMARY:Artist Talk: Yinka Shonibare
@@ -308,7 +288,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-filmmaker-mixer@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:Event: Filmmaker Mixer
@@ -328,7 +308,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-11-public-plein-air-painting@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261211T140000Z
 DTEND:20261211T170000Z
 SUMMARY:Painting Session: Public Plein Air Painting
@@ -341,7 +321,7 @@ CATEGORIES:Painting Session
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-11-lan-tuazon-crystal-bi@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261211T193000Z
 DTEND:20261211T210000Z
 SUMMARY:Panel: Lan Tuazon + Crystal Bi
@@ -358,7 +338,7 @@ CATEGORIES:Panel
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-11--mycorrhiza-unseen-connections-@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261211T223000Z
 DTEND:20261212T003000Z
 SUMMARY:Opening Reception: "Mycorrhiza: Unseen Connections"
@@ -373,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-11-the-inevitable-return-exploding-plastic-revisited@boston
  -art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T000000Z
 DTEND:20261212T040000Z
 SUMMARY:Performance + Installation: The Inevitable Return—Exploding Plast
@@ -389,7 +369,7 @@ CATEGORIES:Performance + Installation
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-11-dwri-letterpress@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -404,7 +384,7 @@ CATEGORIES:Open House
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-cultural-survival-bazaar@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -421,7 +401,7 @@ CATEGORIES:Market
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-winter-makers-market@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -438,7 +418,7 @@ CATEGORIES:Market
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-holiday-walk@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T170000Z
 DTEND:20261212T220000Z
 SUMMARY:Event: Holiday Walk
@@ -452,7 +432,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-forum-for-us@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Conversation: Forum for Us
@@ -466,7 +446,7 @@ CATEGORIES:Conversation
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-old-schwamb-mill@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T190000Z
 DTEND:20261212T200000Z
 SUMMARY:Behind-the-Scenes Tour: Old Schwamb Mill
@@ -480,7 +460,7 @@ CATEGORIES:Behind-the-Scenes Tour
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12--glancing-back-fifty-years-human-@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:Opening Reception: "Glancing Back Fifty Years" + "Human"
@@ -493,7 +473,7 @@ CATEGORIES:Opening Reception
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-jewelry-show@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261212T220000Z
 DTEND:20261213T020000Z
 SUMMARY:Event: Jewelry Show
@@ -507,7 +487,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-barn-solstice@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Event: Barn Solstice
@@ -521,7 +501,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-pushovers-mantilla-mela-reichman@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Performance: Pushovers + Mantilla/Mela/Reichman
@@ -536,7 +516,7 @@ CATEGORIES:Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-13-ayla-tanurhan@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Curator Talk: Ayla Tanurhan
@@ -549,7 +529,7 @@ CATEGORIES:Curator Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-13-glotech-cantana@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T170000Z
 DTEND:20261213T180000Z
 SUMMARY:Performance: Glotech Cantana
@@ -564,7 +544,7 @@ CATEGORIES:Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-13-michele-lander-feinberg@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Artist Talk: Michele Lander Feinberg
@@ -577,7 +557,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-14-annual-photobook-auction@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261214T220000Z
 DTEND:20261215T010000Z
 SUMMARY:Event: Annual Photobook Auction
@@ -589,7 +569,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-jocelyn-lee@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261215T223000Z
 DTEND:20261216T000000Z
 SUMMARY:Artist Talk: Jocelyn Lee
@@ -603,7 +583,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-budgeting-financial-tracking-for-artists@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
 SUMMARY:Workshop: Budgeting + Financial Tracking for Artists
@@ -617,7 +597,7 @@ CATEGORIES:Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-closing-reception-community-dinner@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART:20261215T230000Z
 DTEND:20261216T020000Z
 SUMMARY:Reception: Closing Reception + Community Dinner
@@ -631,7 +611,7 @@ CATEGORIES:Reception
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-closes-where-s-boston-50-years-later@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -646,7 +626,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-closes-knowledge-is-myth-chimeric-continuities@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -662,7 +642,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-closes-brooke-stewart-scoreboard@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -676,7 +656,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-concert-zine-project@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -692,7 +672,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -706,7 +686,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261209T224519Z
+DTSTAMP:20261210T230133Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T22:45:19.153Z",
- "today": "2026-12-09",
+ "updated": "2026-12-10T23:01:33.634Z",
+ "today": "2026-12-10",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 8–15 🌟",
@@ -14,60 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/09",
-   "url": "https://lockegallery.fas.harvard.edu/event/faculty-directors-tour-professor-cecile-fromont?occ_id=0",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-09--an-introduction-to-van-l-v-",
-   "category": "Tour",
-   "title": "\"An Introduction to Van Lévé",
-   "description": "Led by Professor Cécile Fromont",
-   "presenter": "Hutchins Center for African and African American Research",
-   "location": "102 Mount Auburn St., Cambridge",
-   "online": false,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "4:00 PM",
-   "lat": 42.3727122,
-   "lng": -71.1207991
-  },
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/09",
-   "url": "https://carpenter.center/programs/artadia",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-09-artadia-boston",
-   "category": "Presentation + Conversation",
-   "title": "Artadia Boston",
-   "description": "Celebrate Artadia Boston's recently announced 2026 awardees: Cathy Della Lucia, Harry Gould Harvey IV, and Eric Rannestad",
-   "presenter": "Carpenter Center for the Visual Arts",
-   "location": "24 Quincy St., Cambridge",
-   "online": false,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "6:00–8:00 PM",
-   "lat": 42.3736458,
-   "lng": -71.11426089999999
-  },
-  {
-   "kind": "event",
-   "header": "WEDNESDAY 12/09",
-   "url": "https://secure.cctvcambridge.org/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F64884",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-09-adaptation-response",
-   "category": "Screening",
-   "title": "Adaptation + Response",
-   "description": "Short films created by CCTV's Youth Media Artists",
-   "presenter": "Cambridge Community Television",
-   "location": "MIT Welcome Center, 292 Main St., Cambridge",
-   "online": false,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "6:00–8:00 PM",
-   "lat": 42.3633653,
-   "lng": -71.1008622
-  },
   {
    "kind": "event",
    "header": "THUR.12/10+SUN.12/13",

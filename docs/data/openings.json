@@ -1,38 +1,8 @@
 {
- "updated": "2026-12-09T22:45:19.154Z",
- "today": "2026-12-09",
- "through": "2027-01-08",
+ "updated": "2026-12-10T23:01:33.645Z",
+ "today": "2026-12-10",
+ "through": "2027-01-09",
  "openings": [
-  {
-   "id": "debra-fleury-human",
-   "title": "Debra Fleury: Human",
-   "opens": "2026-12-10",
-   "closes": "2027-01-24",
-   "venue": "Boston Sculptors Gallery",
-   "neighborhood": "South End",
-   "blurb": "Exploring human difference, similarity, and energy through abstraction.",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/Screenshot-2026-10-28-at-12.44.24-PM.png",
-   "address": "486 Harrison Avenue, Boston, MA, USA",
-   "lat": 42.3421828,
-   "lng": -71.0657576,
-   "url": "https://artradar.org/exhibition/debra-fleury-human",
-   "venueUrl": "https://www.bostonsculptors.com/"
-  },
-  {
-   "id": "glancing-back-fifty-years-murray-dewart",
-   "title": "Glancing Back Fifty Years: Murray Dewart",
-   "opens": "2026-12-10",
-   "closes": "2027-01-24",
-   "venue": "Boston Sculptors Gallery",
-   "neighborhood": "South End",
-   "blurb": "50 years of works in wood, bronze, steel and aluminum.",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/Screenshot-2026-10-28-at-12.48.15-PM.png",
-   "address": "486 Harrison Avenue, Boston, MA, USA",
-   "lat": 42.3421828,
-   "lng": -71.0657576,
-   "url": "https://artradar.org/exhibition/glancing-back-fifty-years-murray-dewart",
-   "venueUrl": "https://www.bostonsculptors.com/"
-  },
   {
    "id": "good-deal",
    "title": "Good Deal",
@@ -187,6 +157,66 @@
    "lng": -71.0698345,
    "url": "https://artradar.org/exhibition/chromatica",
    "venueUrl": "https://leicacamerausa.com/pages/world-of-leica/leica-store-boston.html"
+  },
+  {
+   "id": "between-here-there",
+   "title": "Between Here + There",
+   "opens": "2027-01-09",
+   "closes": "2027-03-07",
+   "venue": "Arlington Center for the Arts",
+   "neighborhood": "Arlington",
+   "blurb": "A collaborative, regional art exhibition exploring the fives senses!",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/Welcome-Home-2025_Gallery-Shots-8-scaled.jpg",
+   "address": "Arlington Center for the Arts, Academy Street, Arlington, MA, USA",
+   "lat": 42.4151778,
+   "lng": -71.1567038,
+   "url": "https://artradar.org/exhibition/between-here-there",
+   "venueUrl": "https://www.acarts.org/"
+  },
+  {
+   "id": "all-members-show-2027",
+   "title": "All Members Show 2027",
+   "opens": "2027-01-09",
+   "closes": "2027-02-07",
+   "venue": "Copley Society of Art",
+   "neighborhood": "Back Bay",
+   "blurb": null,
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/FP26-Raffle-Logos.jpg",
+   "address": "158 Newbury Street, Boston, MA, USA",
+   "lat": 42.3505059,
+   "lng": -71.0782438,
+   "url": "https://artradar.org/exhibition/all-members-show-2027",
+   "venueUrl": "https://copleysociety.org/"
+  },
+  {
+   "id": "return-renewal",
+   "title": "Return & Renewal",
+   "opens": "2027-01-09",
+   "closes": "2027-02-28",
+   "venue": "Pucker Gallery",
+   "neighborhood": "Back Bay",
+   "blurb": "New mobiles and kinetic sculptures by Mark Davis.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/MD995_print-scaled.jpg",
+   "address": "240 Newbury Street 3rd floor, Boston, MA 02116, USA",
+   "lat": 42.3494871,
+   "lng": -71.0818577,
+   "url": "https://artradar.org/exhibition/return-renewal",
+   "venueUrl": "https://www.puckergallery.com/"
+  },
+  {
+   "id": "the-whisper-of-nature",
+   "title": "The Whisper of Nature",
+   "opens": "2027-01-09",
+   "closes": "2027-02-28",
+   "venue": "Pucker Gallery",
+   "neighborhood": "Back Bay",
+   "blurb": "New oil paintings and pastel drawings by Jim Schantz.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/JMS835_print-scaled.jpg",
+   "address": "240 Newbury Street 3rd floor, Boston, MA 02116, USA",
+   "lat": 42.3494871,
+   "lng": -71.0818577,
+   "url": "https://artradar.org/exhibition/the-whisper-of-nature",
+   "venueUrl": "https://www.puckergallery.com/"
   }
  ]
 }
