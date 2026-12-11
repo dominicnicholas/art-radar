@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T23:01:33.645Z",
- "today": "2026-12-10",
- "through": "2027-01-09",
+ "updated": "2026-12-11T22:45:13.185Z",
+ "today": "2026-12-11",
+ "through": "2027-01-10",
  "openings": [
   {
    "id": "good-deal",
@@ -86,16 +86,31 @@
   {
    "id": "response",
    "title": "Response",
-   "opens": "2027-01-01",
+   "opens": "2027-01-02",
    "closes": "2027-01-31",
    "venue": "Kingston Gallery",
    "neighborhood": "South End",
-   "blurb": null,
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/13-Custody-2010-scaled.jpg",
+   "blurb": "Two decades of multi-media works that pay homage to global injustices.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/12/02-2026-For-Lorenzo-Salgado-Araujo-1-scaled.jpg",
    "address": "450 Harrison Avenue suite 43, Boston, MA 02118, USA",
    "lat": 42.342671,
    "lng": -71.0645701,
    "url": "https://artradar.org/exhibition/response",
+   "venueUrl": "https://www.kingstongallery.com/"
+  },
+  {
+   "id": "the-shortcut",
+   "title": "The Shortcut",
+   "opens": "2027-01-02",
+   "closes": "2027-01-31",
+   "venue": "Kingston Gallery",
+   "neighborhood": "South End",
+   "blurb": "Palladium-prints that document an artist's moment of respite across time.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/12/mckenna-SouthMeadow1-2025-02-theroad-2375-1.jpg",
+   "address": "450 Harrison Avenue suite 43, Boston, MA 02118, USA",
+   "lat": 42.342671,
+   "lng": -71.0645701,
+   "url": "https://artradar.org/exhibition/the-shortcut",
    "venueUrl": "https://www.kingstongallery.com/"
   },
   {
