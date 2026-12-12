@@ -1,43 +1,8 @@
 {
- "updated": "2026-12-11T22:45:13.185Z",
- "today": "2026-12-11",
- "through": "2027-01-10",
+ "updated": "2026-12-12T22:45:17.080Z",
+ "today": "2026-12-12",
+ "through": "2027-01-11",
  "openings": [
-  {
-   "id": "good-deal",
-   "title": "Good Deal",
-   "opens": "2026-12-12",
-   "closes": "2027-01-31",
-   "venue": "Distillery Gallery",
-   "neighborhood": "Seaport",
-   "blurb": "A group exhibition organized by local artist collective, Copenger.",
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/834333930_18118825750973009_610106142631144278_n.jpg",
-   "address": "516 E 2nd St, Boston, MA 02127, USA",
-   "lat": 42.3374238,
-   "lng": -71.0418838,
-   "url": "https://artradar.org/exhibition/good-deal",
-   "venueUrl": "https://distillery-gallery.com/",
-   "reception": {
-    "date": "2026-12-12",
-    "time": "7:00–10:00 PM",
-    "url": "https://www.instagram.com/p/DgdKyIsn3Zf/"
-   }
-  },
-  {
-   "id": "curatorial-practices-exhibition-2026",
-   "title": "CURATORIAL PRACTICES EXHIBITION 2026",
-   "opens": "2026-12-12",
-   "closes": "2027-02-07",
-   "venue": "MassArt x SoWa Gallery",
-   "neighborhood": "South End",
-   "blurb": null,
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/08/BAR-03.png",
-   "address": "460 Harrison Avenue, Boston, MA, USA",
-   "lat": 42.3420909,
-   "lng": -71.06315140000001,
-   "url": "https://artradar.org/exhibition/curatorial-practices-exhibition-2026",
-   "venueUrl": "https://sowa.massart.edu"
-  },
   {
    "id": "delight-is-necessity",
    "title": "Delight is Necessity",
@@ -232,6 +197,36 @@
    "lng": -71.0818577,
    "url": "https://artradar.org/exhibition/the-whisper-of-nature",
    "venueUrl": "https://www.puckergallery.com/"
+  },
+  {
+   "id": "daily-fiber",
+   "title": "Daily Fiber",
+   "opens": "2027-01-11",
+   "closes": "2027-02-26",
+   "venue": "Gateway Arts",
+   "neighborhood": "Brookline",
+   "blurb": "An exhibition of fiber works by Gateway artists",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/2023-logo-scaled.jpg",
+   "address": "Gateway Arts - Studio Art Center, Gallery, and Store, Station Street, Brookline, MA, USA",
+   "lat": 42.33271209999999,
+   "lng": -71.11773749999999,
+   "url": "https://artradar.org/exhibition/daily-fiber",
+   "venueUrl": "https://gatewayarts.org/"
+  },
+  {
+   "id": "what-we-have-always-known-an-exploration-of-ancestral-intelligence-modern-science-and-the-future-of-human-health",
+   "title": "What We Have Always Known: An Exploration of Ancestral Intelligence, Modern Science, and the Future of Human Health",
+   "opens": "2027-01-11",
+   "closes": "2027-02-21",
+   "venue": "RSM Gallery at Bentley University Library",
+   "neighborhood": "Waltham",
+   "blurb": "Zainab Sumu's SOWO series based on Sande/Sowo traditions will be on exbibit",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/11/SOWO-l-scaled.jpg",
+   "address": "175 Forest St, Waltham, MA 02452, USA",
+   "lat": 42.3940936,
+   "lng": -71.2138203,
+   "url": "https://artradar.org/exhibition/what-we-have-always-known-an-exploration-of-ancestral-intelligence-modern-science-and-the-future-of-human-health",
+   "venueUrl": "https://www.bentley.edu/library/art-gallery"
   }
  ]
 }
