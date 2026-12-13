@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -38,7 +38,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -51,7 +51,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -65,7 +65,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-shortcut@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -79,7 +79,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-red-2027-2@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-texture-of@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -107,7 +107,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -121,7 +121,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-chromatica@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -135,7 +135,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-between-here-there@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-all-members-show-2027@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-return-renewal@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -175,7 +175,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-whisper-of-nature@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -188,7 +188,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-daily-fiber@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -203,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:opening-what-we-have-always-known-an-exploration-of-ancestral-intellige
  nce-modern-science-and-the-future-of-human-health@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -221,7 +221,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-10-ceramics-program-show-sale@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -237,23 +237,8 @@ URL:https://ofa.fas.harvard.edu/ceramics/show-and-sale
 CATEGORIES:Art Market
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-11-dwri-letterpress@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Open House: Dwri Letterpress
-LOCATION:40 Rice St.\, Providence\, RI\, 5:00–8:00 PM (Fri.) + 11:00 AM
- –6:00 PM (Sat.)
-DESCRIPTION:Prints\, cards\, calendars\, a tattoo pop-up\, and more\nPresen
- ted by DWRI Letterpress\nhttps://www.instagram.com/p/DgqHhWcqsxK/?hl=en\nF
- rom Boston Art Review’s Weekly Happenings
-URL:https://www.instagram.com/p/DgqHhWcqsxK/?hl=en
-CATEGORIES:Open House
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-2026-12-12-cultural-survival-bazaar@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -270,7 +255,7 @@ CATEGORIES:Market
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-12-winter-makers-market@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -286,119 +271,8 @@ URL:https://www.eventbrite.com/e/winter-makers-market-tickets-2006038625530
 CATEGORIES:Market
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-12-holiday-walk@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261212T170000Z
-DTEND:20261212T220000Z
-SUMMARY:Event: Holiday Walk
-LOCATION:Multiple locations\, Rocky Neck\, Gloucester
-DESCRIPTION:Presented by Rocky Neck Art Colony\nhttps://www.rockyneckartcol
- ony.org/program-events/calendar/rocky-neck-holiday-art-walk\nFrom Boston A
- rt Review’s Weekly Happenings
-URL:https://www.rockyneckartcolony.org/program-events/calendar/rocky-neck-h
- oliday-art-walk
-CATEGORIES:Event
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-forum-for-us@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
-SUMMARY:Conversation: Forum for Us
-LOCATION:1463 Dorchester Ave.\, Dorchester
-DESCRIPTION:A gathering of families\, organizers\, artists\, and youth lead
- ers for an intergenerational conversation on social and political topics\n
- Presented by JustBook-ish\nhttps://oldschwambmill.org/events/\nFrom Boston
-  Art Review’s Weekly Happenings
-URL:https://oldschwambmill.org/events/
-CATEGORIES:Conversation
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-old-schwamb-mill@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261212T190000Z
-DTEND:20261212T200000Z
-SUMMARY:Behind-the-Scenes Tour: Old Schwamb Mill
-LOCATION:17 Mill Lane\, Arlington
-DESCRIPTION:A special basement tour exploring parts of the Mill that are no
- t typically included in its regular visitor experience\nPresented by Old S
- chwamb Mill\nhttps://oldschwambmill.org/events/\nFrom Boston Art Review’
- s Weekly Happenings
-URL:https://oldschwambmill.org/events/
-CATEGORIES:Behind-the-Scenes Tour
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12--glancing-back-fifty-years-human-@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261212T190000Z
-DTEND:20261212T220000Z
-SUMMARY:Opening Reception: "Glancing Back Fifty Years" + "Human"
-LOCATION:486 Harrison Ave.
-DESCRIPTION:Featuring works by Murray Dewart and Debra Fleury\nPresented by
-  Boston Sculptors Gallery\nhttps://www.bostonsculptors.com\nFrom Boston Ar
- t Review’s Weekly Happenings
-URL:https://www.bostonsculptors.com
-CATEGORIES:Opening Reception
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-jewelry-show@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261212T220000Z
-DTEND:20261213T020000Z
-SUMMARY:Event: Jewelry Show
-LOCATION:1386B Beacon St.\, Brookline
-DESCRIPTION:Featuring a collection of works by New York–based jewelry art
- ist and designer Olga Beolli\nPresented by Diana Stelin Gallery\nhttps://w
- ww.instagram.com/p/DgapVXSjT3O/\nFrom Boston Art Review’s Weekly Happeni
- ngs
-URL:https://www.instagram.com/p/DgapVXSjT3O/
-CATEGORIES:Event
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-barn-solstice@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261213T000000Z
-DTEND:20261213T020000Z
-SUMMARY:Event: Barn Solstice
-LOCATION:18 Mill Lane\, Arlington
-DESCRIPTION:Featuring a reading by Nina MacLaughlin from her essay "Winter 
- Solstice" and music by Layperson\nPresented by the Barn at Schwamb Mill\nh
- ttps://www.instagram.com/p/DfZ4QrJkbPm/?img_index=4\nFrom Boston Art Revie
- w’s Weekly Happenings
-URL:https://www.instagram.com/p/DfZ4QrJkbPm/?img_index=4
-CATEGORIES:Event
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12--good-deal-@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261213T000000Z
-DTEND:20261213T030000Z
-SUMMARY:Opening Reception: "Good Deal"
-LOCATION:516 East 2nd St.
-DESCRIPTION:Featuring works by the artists of Copenger\nPresented by the Di
- stilery Gallery\nhttps://www.instagram.com/p/DgdKyIsn3Zf/\nFrom Boston Art
-  Review’s Weekly Happenings
-URL:https://www.instagram.com/p/DgdKyIsn3Zf/
-CATEGORIES:Opening Reception
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-pushovers-mantilla-mela-reichman@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Performance: Pushovers + Mantilla/Mela/Reichman
-LOCATION:170 Beacon St.
-DESCRIPTION:An evening of experimental music and improvisation featuring se
- ts\nPresented by Non-Event and Goethe-Institut Boston\nhttps://www.noneven
- t.org/concerts/2026-12-12-26-pushovers-mantilla-mela-reichman\nFrom Boston
-  Art Review’s Weekly Happenings
-URL:https://www.nonevent.org/concerts/2026-12-12-26-pushovers-mantilla-mela
- -reichman
-CATEGORIES:Performance
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-2026-12-13-ayla-tanurhan@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
 SUMMARY:Curator Talk: Ayla Tanurhan
@@ -411,7 +285,7 @@ CATEGORIES:Curator Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-13-glotech-cantana@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261213T170000Z
 DTEND:20261213T180000Z
 SUMMARY:Performance: Glotech Cantana
@@ -426,7 +300,7 @@ CATEGORIES:Performance
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-13-michele-lander-feinberg@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Artist Talk: Michele Lander Feinberg
@@ -439,7 +313,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-14-annual-photobook-auction@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261214T220000Z
 DTEND:20261215T010000Z
 SUMMARY:Event: Annual Photobook Auction
@@ -451,7 +325,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-jocelyn-lee@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261215T223000Z
 DTEND:20261216T000000Z
 SUMMARY:Artist Talk: Jocelyn Lee
@@ -465,7 +339,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-budgeting-financial-tracking-for-artists@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
 SUMMARY:Workshop: Budgeting + Financial Tracking for Artists
@@ -479,7 +353,7 @@ CATEGORIES:Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-closing-reception-community-dinner@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART:20261215T230000Z
 DTEND:20261216T020000Z
 SUMMARY:Reception: Closing Reception + Community Dinner
@@ -492,23 +366,8 @@ URL:https://www.instagram.com/p/DgI_a0GhH00/
 CATEGORIES:Reception
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-closes-where-s-boston-50-years-later@boston-art-map
-DTSTAMP:20261212T224517Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Last day: Where's Boston? 50 Years Later (Boston Athenaeum)
-LOCATION:10 1/2 Beacon St.\, Boston
-DESCRIPTION:Featuring photographs by Constantine Manos READ THE FEATURE\nht
- tps://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-bosto
- n/
-URL:https://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-
- boston/
-CATEGORIES:Closing
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-closes-knowledge-is-myth-chimeric-continuities@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -524,7 +383,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-closes-brooke-stewart-scoreboard@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -538,7 +397,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-concert-zine-project@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -554,7 +413,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -568,7 +427,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261212T224517Z
+DTSTAMP:20261213T224710Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT

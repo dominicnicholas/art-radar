@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T22:45:17.080Z",
- "today": "2026-12-12",
+ "updated": "2026-12-13T22:47:10.442Z",
+ "today": "2026-12-13",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 8–15 🌟",
@@ -29,26 +29,8 @@
    "start": "2026-12-10",
    "end": "2026-12-13",
    "time": "10:00 AM–7:00 PM",
-   "lat": 42.3625986,
-   "lng": -71.13120099999999
-  },
-  {
-   "kind": "event",
-   "header": "FRI.12/11+SAT.12/12",
-   "url": "https://www.instagram.com/p/DgqHhWcqsxK/?hl=en",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-11-dwri-letterpress",
-   "category": "Open House",
-   "title": "Dwri Letterpress",
-   "description": "Prints, cards, calendars, a tattoo pop-up, and more",
-   "presenter": "DWRI Letterpress",
-   "location": "40 Rice St., Providence, RI, 5:00–8:00 PM (Fri.) + 11:00 AM–6:00 PM (Sat.)",
-   "online": false,
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "time": null,
-   "lat": null,
-   "lng": null
+   "lat": 42.3632728,
+   "lng": -71.1289029
   },
   {
    "kind": "event",
@@ -65,8 +47,8 @@
    "start": "2026-12-12",
    "end": "2026-12-13",
    "time": "10:00 AM–6:00 PM",
-   "lat": 42.34445069999999,
-   "lng": -71.07125979999999
+   "lat": 42.3447601,
+   "lng": -71.071426
   },
   {
    "kind": "event",
@@ -83,153 +65,8 @@
    "start": "2026-12-12",
    "end": "2026-12-13",
    "time": "12:00–4:00 PM",
-   "lat": 42.3582031,
-   "lng": -71.1098975
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.rockyneckartcolony.org/program-events/calendar/rocky-neck-holiday-art-walk",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-holiday-walk",
-   "category": "Event",
-   "title": "Holiday Walk",
-   "description": null,
-   "presenter": "Rocky Neck Art Colony",
-   "location": "Multiple locations, Rocky Neck, Gloucester",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "12:00–5:00 PM",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://oldschwambmill.org/events/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-forum-for-us",
-   "category": "Conversation",
-   "title": "Forum for Us",
-   "description": "A gathering of families, organizers, artists, and youth leaders for an intergenerational conversation on social and political topics",
-   "presenter": "JustBook-ish",
-   "location": "1463 Dorchester Ave., Dorchester",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "2:00 PM",
-   "lat": 42.3005554,
-   "lng": -71.0602715
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://oldschwambmill.org/events/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-old-schwamb-mill",
-   "category": "Behind-the-Scenes Tour",
-   "title": "Old Schwamb Mill",
-   "description": "A special basement tour exploring parts of the Mill that are not typically included in its regular visitor experience",
-   "presenter": "Old Schwamb Mill",
-   "location": "17 Mill Lane, Arlington",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "2:00–3:00 PM",
-   "lat": 42.4249756,
-   "lng": -71.1779534
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.bostonsculptors.com",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12--glancing-back-fifty-years-human-",
-   "category": "Opening Reception",
-   "title": "\"Glancing Back Fifty Years\" + \"Human\"",
-   "description": "Featuring works by Murray Dewart and Debra Fleury",
-   "presenter": "Boston Sculptors Gallery",
-   "location": "486 Harrison Ave.",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "2:00–5:00 PM",
-   "lat": 42.3421828,
-   "lng": -71.0657576
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.instagram.com/p/DgapVXSjT3O/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-jewelry-show",
-   "category": "Event",
-   "title": "Jewelry Show",
-   "description": "Featuring a collection of works by New York–based jewelry artist and designer Olga Beolli",
-   "presenter": "Diana Stelin Gallery",
-   "location": "1386B Beacon St., Brookline",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "5:00–9:00 PM",
-   "lat": 42.3364199,
-   "lng": -71.1478233
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.instagram.com/p/DfZ4QrJkbPm/?img_index=4",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-barn-solstice",
-   "category": "Event",
-   "title": "Barn Solstice",
-   "description": "Featuring a reading by Nina MacLaughlin from her essay \"Winter Solstice\" and music by Layperson",
-   "presenter": "the Barn at Schwamb Mill",
-   "location": "18 Mill Lane, Arlington",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "7:00–9:00 PM",
-   "lat": 42.4249803,
-   "lng": -71.1780219
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.instagram.com/p/DgdKyIsn3Zf/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12--good-deal-",
-   "category": "Opening Reception",
-   "title": "\"Good Deal\"",
-   "description": "Featuring works by the artists of Copenger",
-   "presenter": "the Distilery Gallery",
-   "location": "516 East 2nd St.",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "7:00–10:00 PM",
-   "lat": 42.3374238,
-   "lng": -71.0418838,
-   "show": "good-deal"
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/12",
-   "url": "https://www.nonevent.org/concerts/2026-12-12-26-pushovers-mantilla-mela-reichman",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-pushovers-mantilla-mela-reichman",
-   "category": "Performance",
-   "title": "Pushovers + Mantilla/Mela/Reichman",
-   "description": "An evening of experimental music and improvisation featuring sets",
-   "presenter": "Non-Event and Goethe-Institut Boston",
-   "location": "170 Beacon St.",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "8:00 PM",
-   "lat": 42.35465809999999,
-   "lng": -71.0764161
+   "lat": 42.3582027,
+   "lng": -71.1099098
   },
   {
    "kind": "event",
@@ -246,8 +83,8 @@
    "start": "2026-12-13",
    "end": "2026-12-13",
    "time": "10:00 AM–12:00 PM",
-   "lat": 42.3392068,
-   "lng": -71.0677443
+   "lat": 42.3392086,
+   "lng": -71.0677057
   },
   {
    "kind": "event",
@@ -300,8 +137,8 @@
    "start": "2026-12-14",
    "end": "2026-12-14",
    "time": "5:00–8:00 PM",
-   "lat": 42.3368427,
-   "lng": -71.09935709999999
+   "lat": 42.3368244,
+   "lng": -71.0993086
   },
   {
    "kind": "event",
@@ -361,20 +198,6 @@
  "closings": [
   {
    "kind": "closing",
-   "header": "CLOSES 12/12",
-   "url": "https://bostonathenaeum.org/whats-on/exhibitions/50-years-later-wheres-boston/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-1-2026",
-   "id": "bar-closes-where-s-boston-50-years-later",
-   "title": "Where's Boston? 50 Years Later",
-   "description": "Featuring photographs by Constantine Manos READ THE FEATURE",
-   "venue": "Boston Athenaeum",
-   "location": "10 1/2 Beacon St., Boston",
-   "end": "2026-12-12",
-   "lat": 42.3579479,
-   "lng": -71.06204249999999
-  },
-  {
-   "kind": "closing",
    "header": "CLOSES 12/13",
    "url": "https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continuities",
    "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
@@ -384,8 +207,8 @@
    "venue": "Carpenter Center for the Visual Arts",
    "location": "24 Quincy St., Cambridge",
    "end": "2026-12-13",
-   "lat": 42.3736458,
-   "lng": -71.11426089999999
+   "lat": 42.3737039,
+   "lng": -71.1142758
   },
   {
    "kind": "closing",
@@ -398,8 +221,8 @@
    "venue": "Praise Shadows Art Gallery",
    "location": "129 Kingston St., Boston",
    "end": "2026-12-15",
-   "lat": 42.3519125,
-   "lng": -71.05953029999999
+   "lat": 42.351899,
+   "lng": -71.0594172
   }
  ],
  "opencalls": [

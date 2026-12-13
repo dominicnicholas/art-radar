@@ -153,5 +153,30 @@
   "lat": 42.5277533,
   "lng": -70.8922272,
   "via": "osm"
+ },
+ "224 Western Avenue, Allston": {
+  "lat": 42.3632728,
+  "lng": -71.1289029,
+  "via": "osm"
+ },
+ "263 Pearl Street, Cambridge": {
+  "lat": 42.3582027,
+  "lng": -71.1099098,
+  "via": "osm"
+ },
+ "59 Wareham Street, Boston": {
+  "lat": 42.3392086,
+  "lng": -71.0677057,
+  "via": "osm"
+ },
+ "24 Quincy Street, Cambridge": {
+  "lat": 42.3737039,
+  "lng": -71.1142758,
+  "via": "osm"
+ },
+ "129 Kingston Street, Boston": {
+  "lat": 42.351899,
+  "lng": -71.0594172,
+  "via": "osm"
  }
 }
