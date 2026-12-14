@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T22:47:10.442Z",
- "today": "2026-12-13",
+ "updated": "2026-12-14T22:45:11.928Z",
+ "today": "2026-12-14",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 8–15 🌟",
@@ -16,114 +16,6 @@
  "events": [
   {
    "kind": "event",
-   "header": "THUR.12/10+SUN.12/13",
-   "url": "https://ofa.fas.harvard.edu/ceramics/show-and-sale",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-10-ceramics-program-show-sale",
-   "category": "Art Market",
-   "title": "Ceramics Program Show + Sale",
-   "description": "A four-day exhibition and sale featuring thousands of pieces of original ceramic artwork by instructors, staff, and participants in classes at the Ceramics Program, Office for the Arts at Harvard",
-   "presenter": "Ceramics Program, Office for the Arts at Harvard",
-   "location": "224 Western Ave., Allston",
-   "online": false,
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "time": "10:00 AM–7:00 PM",
-   "lat": 42.3632728,
-   "lng": -71.1289029
-  },
-  {
-   "kind": "event",
-   "header": "SAT.12/12+SUN.12/13",
-   "url": "https://www.bazaar.culturalsurvival.org/boston",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-cultural-survival-bazaar",
-   "category": "Market",
-   "title": "Cultural Survival Bazaar",
-   "description": "This vibrant marketplace connects visitors directly with Indigenous artists from five continents, offering an immersive experience filled with museum-quality crafts, cultural foods, and live musical performances.",
-   "presenter": "Boston Center for the Arts",
-   "location": "BCA Cyclorama, 539 Tremont St.",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "10:00 AM–6:00 PM",
-   "lat": 42.3447601,
-   "lng": -71.071426
-  },
-  {
-   "kind": "event",
-   "header": "SAT.12/12+SUN.12/13",
-   "url": "https://www.eventbrite.com/e/winter-makers-market-tickets-2006038625530?utm_content=attendeeshare&utm_term=es1-listing-c&aff=ebdsshcopyurl",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-12-winter-makers-market",
-   "category": "Market",
-   "title": "Winter Makers Market",
-   "description": "Small works, including ceramics, jewelry, paintings, prints, stickers, and photographs, by seven Gallery 263 alum",
-   "presenter": "Gallery 263",
-   "location": "263 Pearl St., Cambridge",
-   "online": false,
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "12:00–4:00 PM",
-   "lat": 42.3582027,
-   "lng": -71.1099098
-  },
-  {
-   "kind": "event",
-   "header": "SUNDAY 12/13",
-   "url": "https://projecthustleboston.org",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-13-ayla-tanurhan",
-   "category": "Curator Talk",
-   "title": "Ayla Tanurhan",
-   "description": "In conjunction with \"MiJung Yun: Gestural Healing, Rupture and Repair\"",
-   "presenter": "Project Hustle",
-   "location": "59 Wareham St.",
-   "online": false,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "10:00 AM–12:00 PM",
-   "lat": 42.3392086,
-   "lng": -71.0677057
-  },
-  {
-   "kind": "event",
-   "header": "SUNDAY 12/13",
-   "url": "https://www.brattleboromuseum.org/event/glotech-cantata-a-performance-of-images/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-13-glotech-cantana",
-   "category": "Performance",
-   "title": "Glotech Cantana",
-   "description": "Created by Amy Beecher, with choreography by Tess Dworman and music by Ryan Gamblin",
-   "presenter": "Brattle Museum & Art Center",
-   "location": "Marlboro Music, 2472 South Rd., Marlboro, VT",
-   "online": false,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "12:00–1:00 PM",
-   "lat": 42.8386724,
-   "lng": -72.7323512
-  },
-  {
-   "kind": "event",
-   "header": "SUNDAY 12/13",
-   "url": "https://joyraft.com/event/artist-talk-art-of-becoming-boston-1048441",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-13-michele-lander-feinberg",
-   "category": "Artist Talk",
-   "title": "Michele Lander Feinberg",
-   "description": "In conjunction with \"Art of Becoming\"",
-   "presenter": "Galatea Fine Art",
-   "location": "460B Harrison Ave.",
-   "online": false,
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "1:00–3:00 PM",
-   "lat": 42.338668,
-   "lng": -71.0705214
-  },
-  {
-   "kind": "event",
    "header": "MONDAY 12/14",
    "url": "https://projecthustleboston.org",
    "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
@@ -137,8 +29,8 @@
    "start": "2026-12-14",
    "end": "2026-12-14",
    "time": "5:00–8:00 PM",
-   "lat": 42.3368244,
-   "lng": -71.0993086
+   "lat": 42.3368427,
+   "lng": -71.09935709999999
   },
   {
    "kind": "event",
@@ -198,20 +90,6 @@
  "closings": [
   {
    "kind": "closing",
-   "header": "CLOSES 12/13",
-   "url": "https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continuities",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-closes-knowledge-is-myth-chimeric-continuities",
-   "title": "Knowledge is Myth: Chimeric Continuities",
-   "description": "Featuring works by Enzo Camacho & Ami Lien, Candice Lin, Cole Lu, and AYDO (Ayoung Yu & Nicholas Oh)",
-   "venue": "Carpenter Center for the Visual Arts",
-   "location": "24 Quincy St., Cambridge",
-   "end": "2026-12-13",
-   "lat": 42.3737039,
-   "lng": -71.1142758
-  },
-  {
-   "kind": "closing",
    "header": "CLOSES 12/15",
    "url": "https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continuities",
    "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
@@ -221,8 +99,8 @@
    "venue": "Praise Shadows Art Gallery",
    "location": "129 Kingston St., Boston",
    "end": "2026-12-15",
-   "lat": 42.351899,
-   "lng": -71.0594172
+   "lat": 42.3519125,
+   "lng": -71.05953029999999
   }
  ],
  "opencalls": [

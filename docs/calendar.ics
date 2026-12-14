@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -38,7 +38,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -51,7 +51,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -65,7 +65,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-shortcut@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -79,7 +79,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-red-2027-2@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-texture-of@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -107,7 +107,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -121,7 +121,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-chromatica@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -135,7 +135,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-between-here-there@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-all-members-show-2027@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-return-renewal@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -175,7 +175,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-whisper-of-nature@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -188,7 +188,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-daily-fiber@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -203,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:opening-what-we-have-always-known-an-exploration-of-ancestral-intellige
  nce-modern-science-and-the-future-of-human-health@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -220,100 +220,8 @@ URL:https://artradar.org/exhibition/what-we-have-always-known-an-exploratio
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-10-ceramics-program-show-sale@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Art Market: Ceramics Program Show + Sale
-LOCATION:224 Western Ave.\, Allston
-DESCRIPTION:A four-day exhibition and sale featuring thousands of pieces of
-  original ceramic artwork by instructors\, staff\, and participants in cla
- sses at the Ceramics Program\, Office for the Arts at Harvard\nPresented b
- y Ceramics Program\, Office for the Arts at Harvard\nHours: 10:00 AM–7:0
- 0 PM\nhttps://ofa.fas.harvard.edu/ceramics/show-and-sale\nFrom Boston Art 
- Review’s Weekly Happenings
-URL:https://ofa.fas.harvard.edu/ceramics/show-and-sale
-CATEGORIES:Art Market
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-cultural-survival-bazaar@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Market: Cultural Survival Bazaar
-LOCATION:BCA Cyclorama\, 539 Tremont St.
-DESCRIPTION:This vibrant marketplace connects visitors directly with Indige
- nous artists from five continents\, offering an immersive experience fille
- d with museum-quality crafts\, cultural foods\, and live musical performan
- ces.\nPresented by Boston Center for the Arts\nHours: 10:00 AM–6:00 PM\n
- https://www.bazaar.culturalsurvival.org/boston\nFrom Boston Art Review’s
-  Weekly Happenings
-URL:https://www.bazaar.culturalsurvival.org/boston
-CATEGORIES:Market
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-12-winter-makers-market@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Market: Winter Makers Market
-LOCATION:263 Pearl St.\, Cambridge
-DESCRIPTION:Small works\, including ceramics\, jewelry\, paintings\, prints
- \, stickers\, and photographs\, by seven Gallery 263 alum\nPresented by Ga
- llery 263\nHours: 12:00–4:00 PM\nhttps://www.eventbrite.com/e/winter-mak
- ers-market-tickets-2006038625530?utm_content=attendeeshare&utm_term=es1-li
- sting-c&aff=ebdsshcopyurl\nFrom Boston Art Review’s Weekly Happenings
-URL:https://www.eventbrite.com/e/winter-makers-market-tickets-2006038625530
- ?utm_content=attendeeshare&utm_term=es1-listing-c&aff=ebdsshcopyurl
-CATEGORIES:Market
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-13-ayla-tanurhan@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART:20261213T150000Z
-DTEND:20261213T170000Z
-SUMMARY:Curator Talk: Ayla Tanurhan
-LOCATION:59 Wareham St.
-DESCRIPTION:In conjunction with "MiJung Yun: Gestural Healing\, Rupture and
-  Repair"\nPresented by Project Hustle\nhttps://projecthustleboston.org\nFr
- om Boston Art Review’s Weekly Happenings
-URL:https://projecthustleboston.org
-CATEGORIES:Curator Talk
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-13-glotech-cantana@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART:20261213T170000Z
-DTEND:20261213T180000Z
-SUMMARY:Performance: Glotech Cantana
-LOCATION:Marlboro Music\, 2472 South Rd.\, Marlboro\, VT
-DESCRIPTION:Created by Amy Beecher\, with choreography by Tess Dworman and 
- music by Ryan Gamblin\nPresented by Brattle Museum & Art Center\nhttps://w
- ww.brattleboromuseum.org/event/glotech-cantata-a-performance-of-images/\nF
- rom Boston Art Review’s Weekly Happenings
-URL:https://www.brattleboromuseum.org/event/glotech-cantata-a-performance-o
- f-images/
-CATEGORIES:Performance
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-13-michele-lander-feinberg@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:Artist Talk: Michele Lander Feinberg
-LOCATION:460B Harrison Ave.
-DESCRIPTION:In conjunction with "Art of Becoming"\nPresented by Galatea Fin
- e Art\nhttps://joyraft.com/event/artist-talk-art-of-becoming-boston-104844
- 1\nFrom Boston Art Review’s Weekly Happenings
-URL:https://joyraft.com/event/artist-talk-art-of-becoming-boston-1048441
-CATEGORIES:Artist Talk
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-2026-12-14-annual-photobook-auction@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART:20261214T220000Z
 DTEND:20261215T010000Z
 SUMMARY:Event: Annual Photobook Auction
@@ -325,7 +233,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-jocelyn-lee@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART:20261215T223000Z
 DTEND:20261216T000000Z
 SUMMARY:Artist Talk: Jocelyn Lee
@@ -339,7 +247,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-budgeting-financial-tracking-for-artists@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
 SUMMARY:Workshop: Budgeting + Financial Tracking for Artists
@@ -353,7 +261,7 @@ CATEGORIES:Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-closing-reception-community-dinner@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART:20261215T230000Z
 DTEND:20261216T020000Z
 SUMMARY:Reception: Closing Reception + Community Dinner
@@ -366,24 +274,8 @@ URL:https://www.instagram.com/p/DgI_a0GhH00/
 CATEGORIES:Reception
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-closes-knowledge-is-myth-chimeric-continuities@boston-art-map
-DTSTAMP:20261213T224710Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Last day: Knowledge is Myth: Chimeric Continuities (Carpenter Cente
- r for the Visual Arts)
-LOCATION:24 Quincy St.\, Cambridge
-DESCRIPTION:Featuring works by Enzo Camacho & Ami Lien\, Candice Lin\, Cole
-  Lu\, and AYDO (Ayoung Yu & Nicholas Oh)\nhttps://carpenter.center/exhibit
- ions/knowledge-is-myth-chimeric-continuities
-URL:https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continu
- ities
-CATEGORIES:Closing
-END:VEVENT
-BEGIN:VEVENT
 UID:bar-closes-brooke-stewart-scoreboard@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -397,7 +289,7 @@ CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-concert-zine-project@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -413,7 +305,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -427,7 +319,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261213T224710Z
+DTSTAMP:20261214T224511Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
