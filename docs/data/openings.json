@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T22:45:11.928Z",
- "today": "2026-12-14",
- "through": "2027-01-13",
+ "updated": "2026-12-15T22:45:27.214Z",
+ "today": "2026-12-15",
+ "through": "2027-01-14",
  "openings": [
   {
    "id": "delight-is-necessity",
@@ -46,7 +46,12 @@
    "lat": 42.3610052,
    "lng": -71.0878262,
    "url": "https://artradar.org/exhibition/list-projects-36-will-stovall",
-   "venueUrl": "https://listart.mit.edu/"
+   "venueUrl": "https://listart.mit.edu/",
+   "reception": {
+    "date": "2026-12-16",
+    "time": "6:00–7:00 PM",
+    "url": "https://listart.mit.edu/calendar/preview-list-projects-36-will-stovall"
+   }
   },
   {
    "id": "response",
@@ -227,6 +232,21 @@
    "lng": -71.2138203,
    "url": "https://artradar.org/exhibition/what-we-have-always-known-an-exploration-of-ancestral-intelligence-modern-science-and-the-future-of-human-health",
    "venueUrl": "https://www.bentley.edu/library/art-gallery"
+  },
+  {
+   "id": "proyecto-solidaridad-gestionando-ternura",
+   "title": "Proyecto Solidaridad: Gestionando Ternura",
+   "opens": "2027-01-14",
+   "closes": "2027-03-27",
+   "venue": "Boston Center for the Arts",
+   "neighborhood": "South End",
+   "blurb": "50+ Puerto Rican artists reflect on the aftermath of Hurricane Maria.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/IMG_8733-scaled.jpg",
+   "address": "539 Tremont Street, Boston, MA 02116, USA",
+   "lat": 42.34445069999999,
+   "lng": -71.07125979999999,
+   "url": "https://artradar.org/exhibition/proyecto-solidaridad-gestionando-ternura",
+   "venueUrl": "https://bostonarts.org/"
   }
  ]
 }

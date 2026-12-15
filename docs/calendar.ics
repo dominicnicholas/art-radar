@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:opening-delight-is-necessity@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-touching-memories@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -37,8 +37,21 @@ URL:https://artradar.org/exhibition/touching-memories
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
+UID:reception-list-projects-36-will-stovall@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261216T230000Z
+DTEND:20261217T000000Z
+SUMMARY:Opening reception: List Projects 36: Will Stovall (MIT List Visual 
+ Arts Center)
+LOCATION:20 Ames Street\, Cambridge\, MA
+DESCRIPTION:On view through 2027-04-11\nhttps://artradar.org/exhibition/lis
+ t-projects-36-will-stovall
+URL:https://listart.mit.edu/calendar/preview-list-projects-36-will-stovall
+CATEGORIES:Opening
+END:VEVENT
+BEGIN:VEVENT
 UID:opening-list-projects-36-will-stovall@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -51,7 +64,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -65,7 +78,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-shortcut@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -79,7 +92,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-red-2027-2@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -93,7 +106,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-texture-of@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -107,7 +120,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -121,7 +134,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-chromatica@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -135,7 +148,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-between-here-there@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -149,7 +162,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-all-members-show-2027@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -162,7 +175,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-return-renewal@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -175,7 +188,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-whisper-of-nature@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -188,7 +201,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-daily-fiber@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -203,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:opening-what-we-have-always-known-an-exploration-of-ancestral-intellige
  nce-modern-science-and-the-future-of-human-health@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -220,20 +233,37 @@ URL:https://artradar.org/exhibition/what-we-have-always-known-an-exploratio
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-14-annual-photobook-auction@boston-art-map
-DTSTAMP:20261214T224511Z
-DTSTART:20261214T220000Z
-DTEND:20261215T010000Z
-SUMMARY:Event: Annual Photobook Auction
-LOCATION:MassArt DMC Atrium\, 621 Huntington Ave.
-DESCRIPTION:Presented by Massachusetts College of Art and Design\nhttps://p
- rojecthustleboston.org\nFrom Boston Art Review’s Weekly Happenings
-URL:https://projecthustleboston.org
+UID:opening-proyecto-solidaridad-gestionando-ternura@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Proyecto Solidaridad: Gestionando Ternura (Boston Center for
+  the Arts)
+LOCATION:539 Tremont Street\, Boston\, MA 02116
+DESCRIPTION:50+ Puerto Rican artists reflect on the aftermath of Hurricane 
+ Maria.\nOn view through 2027-03-27\nhttps://artradar.org/exhibition/proyec
+ to-solidaridad-gestionando-ternura
+URL:https://artradar.org/exhibition/proyecto-solidaridad-gestionando-ternur
+ a
+CATEGORIES:Opening
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-15-boston-art-commission-meeting@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261215T213000Z
+DTEND:20261215T233000Z
+SUMMARY:Event: Boston Art Commission Meeting
+LOCATION:Online
+DESCRIPTION:Learn about new public art coming to Fenway-Kenmore and Downtow
+ n Boston\nPresented by City of Boston Arts and Culture\nhttps://www.boston
+ .gov/public-notices/16688966\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.boston.gov/public-notices/16688966
 CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-jocelyn-lee@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART:20261215T223000Z
 DTEND:20261216T000000Z
 SUMMARY:Artist Talk: Jocelyn Lee
@@ -247,7 +277,7 @@ CATEGORIES:Artist Talk
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-budgeting-financial-tracking-for-artists@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
 SUMMARY:Workshop: Budgeting + Financial Tracking for Artists
@@ -261,7 +291,7 @@ CATEGORIES:Workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-2026-12-15-closing-reception-community-dinner@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART:20261215T230000Z
 DTEND:20261216T020000Z
 SUMMARY:Reception: Closing Reception + Community Dinner
@@ -274,8 +304,254 @@ URL:https://www.instagram.com/p/DgI_a0GhH00/
 CATEGORIES:Reception
 END:VEVENT
 BEGIN:VEVENT
+UID:bar-2026-12-16-costume-making@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261216T230000Z
+DTEND:20261217T020000Z
+SUMMARY:Workshop: Costume-Making
+LOCATION:Artisans Asylum\, 96 Holton St.
+DESCRIPTION:Presented by First Night Boston\nhttps://www.eventbrite.com/e/f
+ ree-fiber-arts-shop-night-tickets-678660781667\nFrom Boston Art Review’s
+  Weekly Happenings
+URL:https://www.eventbrite.com/e/free-fiber-arts-shop-night-tickets-6786607
+ 81667
+CATEGORIES:Workshop
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17-triennial-2028-accelerator@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261217T173000Z
+DTEND:20261217T183000Z
+SUMMARY:Info Session: Triennial 2028 Accelerator
+LOCATION:Online
+DESCRIPTION:Hear from program administrators and ask questions about the Tr
+ iennial 2028 Public Art Accelerator and the Cohort Ten application process
+ .\nPresented by the Boston Public Art Triennial\nhttps://www.thetriennial.
+ org/events/public-art-accelerator-info-session-dec-17\nFrom Boston Art Rev
+ iew’s Weekly Happenings
+URL:https://www.thetriennial.org/events/public-art-accelerator-info-session
+ -dec-17
+CATEGORIES:Info Session
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17-winter-exhibitions@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261217T220000Z
+DTEND:20261218T000000Z
+SUMMARY:Opening Reception: Winter Exhibitions
+LOCATION:1 City Hall Sq.
+DESCRIPTION:Presented by Boston City Hall Galleries\nhttps://www.eventbrite
+ .com/e/winter-exhibitions-opening-reception-tickets-2005408315255?aff=erel
+ expmlt&related_sid=b003186e-dcce-4d3d-863f-3a4fdd75d409&related_item_id=20
+ 05408315255\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/winter-exhibitions-opening-reception-ticke
+ ts-2005408315255?aff=erelexpmlt&related_sid=b003186e-dcce-4d3d-863f-3a4fdd
+ 75d409&related_item_id=2005408315255
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17--emergence-in-times-of-emergency-@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261217T220000Z
+DTEND:20261218T000000Z
+SUMMARY:Opening Reception: "Emergence in Times of Emergency"
+LOCATION:41 2nd St.\, Cambridge
+DESCRIPTION:Featuring works by Adriana G. Prat\nPresented by Multicultural 
+ Arts Center\nhttps://multiculturalartscenter.org/reception-emergence-in-ti
+ mes-of-emergency/\nFrom Boston Art Review’s Weekly Happenings
+URL:https://multiculturalartscenter.org/reception-emergence-in-times-of-eme
+ rgency/
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17--a-place-called-home-@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261217T230000Z
+DTEND:20261218T010000Z
+SUMMARY:Opening Reception: "A Place Called Home"
+LOCATION:104 Mount Auburn St.\, Cambridge
+DESCRIPTION:Featuring archival photos of Cambridge's Port neighborhood from
+  Community Art Center\nPresented by Hutchins Center for African and Africa
+ n American Research\nhttps://hutchinscenter.fas.harvard.edu/event/place-ca
+ lled-home-opening-reception?occ_id=0\nFrom Boston Art Review’s Weekly Ha
+ ppenings
+URL:https://hutchinscenter.fas.harvard.edu/event/place-called-home-opening-
+ reception?occ_id=0
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17--waking-dreams-becoming-american-@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261217T233000Z
+DTEND:20261218T023000Z
+SUMMARY:Opening Reception: "Waking Dreams—Becoming American"
+LOCATION:600 Pleasant St.\, Watertown
+DESCRIPTION:Presented by Project Save Photograph Archive\nhttps://www.event
+ brite.com/e/waking-dreams-becoming-american-exhibition-opening-holiday-par
+ ty-tickets-2004791769149\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/waking-dreams-becoming-american-exhibition
+ -opening-holiday-party-tickets-2004791769149
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-17-merlin-s-academy-of-magic-mysticism@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Interactive Performance: Merlin'S Academy of Magic + Mysticism
+LOCATION:Cambridgeside Mall\, 100 Cambridgeside Pl.
+DESCRIPTION:Presented by Legendary Adventures Entertainment\nHours: 7:00 PM
+ \nhttps://www.eventbrite.com/e/merlins-academy-of-magic-and-mysticism-tick
+ ets-2004164709597\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/merlins-academy-of-magic-and-mysticism-tic
+ kets-2004164709597
+CATEGORIES:Interactive Performance
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-18--ectomies-constructing-the-body-@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Opening Reception: "Ectomies—Constructing the Body"
+LOCATION:96 Holton St.
+DESCRIPTION:Presented by Gallery A2 at Artisans Asylum\nhttps://www.eventbr
+ ite.com/e/open-gallery-ectomies-constructing-the-body-tickets-200159923619
+ 7\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.eventbrite.com/e/open-gallery-ectomies-constructing-the-bod
+ y-tickets-2001599236197
+CATEGORIES:Opening Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-18-the-holiday-stroll@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Market: The Holiday Stroll
+LOCATION:The Charles River Speedway\, 525 Western Ave.\, Brighton\, 5:00–
+ 9:00 PM (Fri.)\, 11:00 AM–5:00 PM (Sat. + Sun.)
+DESCRIPTION:Presented by the Brighton Bazaar\nhttps://www.instagram.com/p/D
+ gvkLb4hZCY/?hl=en\nFrom Boston Art Review’s Weekly Happenings
+URL:https://www.instagram.com/p/DgvkLb4hZCY/?hl=en
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-19-sanctuary@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261219T160000Z
+DTEND:20261219T173000Z
+SUMMARY:Winter Solstice Gathering: Sanctuary
+LOCATION:The Atlas Hotel\, Foxglove Terrace\, 40 Western Ave.\, Allston
+DESCRIPTION:Spend time with Ifé Franklin’s "Dogon/SiriusB" and Stephen H
+ amilton’s "In the Kitchen Garden" before sharing in Nepali-inspired tea 
+ and a guided sound meditation.\nPresented by Marlene Boyette\nhttps://www.
+ eventbrite.com/e/sanctuary-a-winter-solstice-morning-of-art-sound-restorat
+ ion-and-reflection-tickets-2005906748081\nFrom Boston Art Review’s Weekl
+ y Happenings
+URL:https://www.eventbrite.com/e/sanctuary-a-winter-solstice-morning-of-art
+ -sound-restoration-and-reflection-tickets-2005906748081
+CATEGORIES:Winter Solstice Gathering
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-19--crowded-table-surface-feast-@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Closing Reception: "Crowded Table" + "Surface Feast"
+LOCATION:112 Van Zandt Ave.\, Newport\, RI
+DESCRIPTION:Presented by Overlap Art Space\nhttps://overlapartspace.org/cur
+ rent-exhibitions\nFrom Boston Art Review’s Weekly Happenings
+URL:https://overlapartspace.org/current-exhibitions
+CATEGORIES:Closing Reception
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-19-holiday-pop-up@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261219T200000Z
+DTEND:20261220T020000Z
+SUMMARY:Event: Holiday Pop-Up
+LOCATION:541 Mass. Ave.\, Cambridge
+DESCRIPTION:Works by local artists and sounds by Mez.Wav and DJ Te\nPresent
+ ed by Street Theory Collective\nhttps://www.instagram.com/p/Dg3IGFNyJFO/\n
+ From Boston Art Review’s Weekly Happenings
+URL:https://www.instagram.com/p/Dg3IGFNyJFO/
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-19-the-river-echos@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Performance: The River Echos
+LOCATION:BCA Plaza Theater\, 539 Tremont St.
+DESCRIPTION:A dance-theater production inspired by the Ganges River\nPresen
+ ted by Kaaya Vritti Dancer's Collective and Souls of India\nHours: 3:30 PM
+ \nhttps://www.bostontheatrescene.com/shows-and-events/the-river-echoes/\nF
+ rom Boston Art Review’s Weekly Happenings
+URL:https://www.bostontheatrescene.com/shows-and-events/the-river-echoes/
+CATEGORIES:Performance
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-19-year-end-party-fundraiser@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Party: Year-End Party + Fundraiser
+LOCATION:Goethe-Institut Boston\, 170 Beacon St.
+DESCRIPTION:With DJ sets by Mental Drift and Patrick Bryant\, live sets\, r
+ affle prizes and a silent auction\, and more\nPresented by Non-Event\nhttp
+ s://www.nonevent.org/concerts/2026-12-19-26-party\nFrom Boston Art Review
+ ’s Weekly Happenings
+URL:https://www.nonevent.org/concerts/2026-12-19-26-party
+CATEGORIES:Party
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-20--press@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261220T170000Z
+DTEND:20261220T230000Z
+SUMMARY:Open Studios: Ñ Press
+LOCATION:Maverick Landing Community Services\, 31 Liverpool St.\, East Bost
+ on
+DESCRIPTION:Make cards\, shirts\, gifts\, and friends!\nPresented by ñ pre
+ ss\nhttps://www.instagram.com/p/DgqVGF6k_iW/?img_index=1\nFrom Boston Art 
+ Review’s Weekly Happenings
+URL:https://www.instagram.com/p/DgqVGF6k_iW/?img_index=1
+CATEGORIES:Open Studios
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-20-here-there@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261220T190000Z
+DTEND:20261220T213000Z
+SUMMARY:Screening: Here & There
+LOCATION:MIT D-Lab\, 265 Mass. Ave.\, Cambridge
+DESCRIPTION:Short films by individuals from refugee and displaced communiti
+ es from South Sudan\, Syria\, Cambodia\, and Palestine\nPresented by Creat
+ ive Learning Haven and MIT D-Lab\nhttps://luma.com/khtzek32\nFrom Boston A
+ rt Review’s Weekly Happenings
+URL:https://luma.com/khtzek32
+CATEGORIES:Screening
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-2026-12-20-holigays@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART:20261221T003000Z
+DTEND:20261221T023000Z
+SUMMARY:Performance: Holigays
+LOCATION:New England Conservatory\, Jordan Hall\, 30 Gainsborough St.
+DESCRIPTION:Presented by Boston Gay Men's Chorus\nhttps://bgmc.my.salesforc
+ e-sites.com/ticket/?orderSource=BostonArtsReview#/instances/a03Pn00001TkmB
+ iIAJ\nFrom Boston Art Review’s Weekly Happenings
+URL:https://bgmc.my.salesforce-sites.com/ticket/?orderSource=BostonArtsRevi
+ ew#/instances/a03Pn00001TkmBiIAJ
+CATEGORIES:Performance
+END:VEVENT
+BEGIN:VEVENT
 UID:bar-closes-brooke-stewart-scoreboard@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -288,8 +564,38 @@ URL:https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continu
 CATEGORIES:Closing
 END:VEVENT
 BEGIN:VEVENT
+UID:bar-closes-mijung-yun-gestural-healing-rupture-and-repair@boston-art-ma
+ p
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Last day: MiJung Yun: Gestural Healing\, Rupture and Repair (Projec
+ t Hustle)
+LOCATION:59 Wareham St.\, Boston
+DESCRIPTION:https://projecthustleboston.org
+URL:https://projecthustleboston.org
+CATEGORIES:Closing
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-call-open-call-the-triennial-2028-accelerator@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Deadline: Open Call: The Triennial 2028 Accelerator
+DESCRIPTION:The Triennial’s Public Art Accelerator returns with an open c
+ all for three experienced Greater Boston–based artists to be a part of C
+ ohort Ten of the Accelerator and the next Triennial in 2028. Workshops wil
+ l run from March to June 2027 and will culminate in the inclusion of artis
+ t-driven proposals within the Triennial 2028 exhibition\, set to open May 
+ 2028.\nhttps://www.thetriennial.org/open-call
+URL:https://www.thetriennial.org/open-call
+CATEGORIES:Open call
+END:VEVENT
+BEGIN:VEVENT
 UID:bar-call-open-call-concert-zine-project@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -305,21 +611,21 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
 SUMMARY:Deadline: Open Call: Greenhut Artist Residency
 DESCRIPTION:Greenhut invites artists to submit to its two residencies: the 
  Emerging Artist Residency program and the Time and Space program. Both beg
- in in early spring and end in late fall\, and each concludes with an Open 
- Studios and exhibition.\nhttps://www.greenhutresidency.org/residency-2027
+ in in early spring and end in late fall\, and each concludes with an open 
+ studios and exhibition.\nhttps://www.greenhutresidency.org/residency-2027
 URL:https://www.greenhutresidency.org/residency-2027
 CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261214T224511Z
+DTSTAMP:20261215T224527Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
@@ -335,6 +641,41 @@ DESCRIPTION:This national exhibition\, presented by Gallery 263 and juried
  6.9282259941101074218750
 URL:https://gallery263.org/call/kin/?doing_wp_cron=1795540386.9282259941101
  074218750
+CATEGORIES:Open call
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-call-open-call-advocacy-is-love@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Deadline: Open Call: Advocacy Is Love
+DESCRIPTION:Now in its fourth year\, the Women Project Education Fund is br
+ inging together artists\, curators\, advocates\, and community members in 
+ support of bodily freedom and civil rights. Donate original 4 x 6 inch wor
+ k(s) of art to support the Fund for its annual fundraiser and one-night-on
+ ly exhibition\, “Advocacy is Love\,” in Providence on February 12\, 20
+ 27.\nhttps://docs.google.com/forms/d/e/1FAIpQLSdrO4yvyh-Iqzk2Fnm9nXDj_MbUp
+ UaikhVIyho9207_XmIh9Q/viewform
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdrO4yvyh-Iqzk2Fnm9nXDj_MbUpUa
+ ikhVIyho9207_XmIh9Q/viewform
+CATEGORIES:Open call
+END:VEVENT
+BEGIN:VEVENT
+UID:bar-call-open-call-commercial-break@boston-art-map
+DTSTAMP:20261215T224527Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Deadline: Open Call: Commercial Break
+DESCRIPTION:Green Streets Initiative invites Massachusetts-based artists to
+  create a video or image advertisement that inspires people to walk\, bike
+ \, or take a bus or train. The six winning ads run on Facebook and Instagr
+ am during Super Bowl week. An award of $500 will be offered for the winnin
+ g video and $125 for the winning image.\nhttps://www.gogreenstreets.org/ch
+ allenges/commercial-break?utm_campaign=commercial-break
+URL:https://www.gogreenstreets.org/challenges/commercial-break?utm_campaign
+ =commercial-break
 CATEGORIES:Open call
 END:VEVENT
 END:VCALENDAR

@@ -178,5 +178,36 @@
   "lat": 42.351899,
   "lng": -71.0594172,
   "via": "osm"
+ },
+ "104 Mount Auburn Street, Cambridge": {
+  "lat": 42.372677,
+  "lng": -71.1207615,
+  "via": "osm"
+ },
+ "100 Cambridgeside Pl., Boston": {
+  "lat": 42.3686482,
+  "lng": -71.0764564,
+  "via": "osm"
+ },
+ "525 Western Avenue, Brighton, 5:00–9:00 PM (Fri.), 11:00 AM–5:00 PM (Sat. + Sun.)": null,
+ "40 Western Avenue, Allston": {
+  "lat": 42.3636104,
+  "lng": -71.1217542,
+  "via": "osm"
+ },
+ "112 Van Zandt Avenue, Newport, RI": {
+  "lat": 41.5000393,
+  "lng": -71.3119264,
+  "via": "osm"
+ },
+ "265 Mass. Avenue, Cambridge": {
+  "lat": 42.3813196,
+  "lng": -71.119844,
+  "via": "osm"
+ },
+ "30 Gainsborough Street, Boston": {
+  "lat": 42.3410873,
+  "lng": -71.0862053,
+  "via": "osm"
  }
 }
