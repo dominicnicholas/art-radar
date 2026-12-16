@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T01:15:48.850Z",
- "today": "2026-12-15",
+ "updated": "2026-12-16T22:45:17.989Z",
+ "today": "2026-12-16",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 15–22 🎈",
@@ -14,78 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/15",
-   "url": "https://www.boston.gov/public-notices/16688966",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-15-boston-art-commission-meeting",
-   "category": "Event",
-   "title": "Boston Art Commission Meeting",
-   "description": "Learn about new public art coming to Fenway-Kenmore and Downtown Boston",
-   "presenter": "City of Boston Arts and Culture",
-   "location": null,
-   "online": true,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "4:30–6:30 PM",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/15",
-   "url": "https://www.eventbrite.com/e/jocelyn-lee-lens-on-life-tickets-2005313023234?aff=oddtdtcreator",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-2026-12-15-jocelyn-lee",
-   "category": "Artist Talk",
-   "title": "Jocelyn Lee",
-   "description": "Joined by Jorge S. Arango",
-   "presenter": "the Docent's Collection",
-   "location": "184 Middle St., Loft 305, Portland, ME",
-   "online": false,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "5:30–7:00 PM",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/15",
-   "url": "https://www.eventbrite.com/e/skill-clinics-101-budget-budget-tracking-tickets-2003943524025",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-15-budgeting-financial-tracking-for-artists",
-   "category": "Workshop",
-   "title": "Budgeting + Financial Tracking for Artists",
-   "description": "Led by J. Cottle",
-   "presenter": "Arts Action Consortium",
-   "location": "94 Green St., Jamaica Plain",
-   "online": false,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "6:00–8:00 PM",
-   "lat": 42.3114183,
-   "lng": -71.1089062
-  },
-  {
-   "kind": "event",
-   "header": "TUESDAY 12/15",
-   "url": "https://www.instagram.com/p/DgI_a0GhH00/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-15-closing-reception-community-dinner",
-   "category": "Reception",
-   "title": "Closing Reception + Community Dinner",
-   "description": "Celebrate the closing of \"The Course of Liberty\" by Jeremy Dennis and the first year of Airtight Garage",
-   "presenter": "Airtight Garage",
-   "location": "30 Northey St., Salem",
-   "online": false,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "time": "6:00–9:00 PM",
-   "lat": 42.5277533,
-   "lng": -70.8922272
-  },
   {
    "kind": "event",
    "header": "WEDNESDAY 12/16",
@@ -414,20 +342,6 @@
   }
  ],
  "closings": [
-  {
-   "kind": "closing",
-   "header": "CLOSES 12/15",
-   "url": "https://carpenter.center/exhibitions/knowledge-is-myth-chimeric-continuities",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-8-2026",
-   "id": "bar-closes-brooke-stewart-scoreboard",
-   "title": "Brooke Stewart: Scoreboard",
-   "description": null,
-   "venue": "Praise Shadows Art Gallery",
-   "location": "129 Kingston St., Boston",
-   "end": "2026-12-15",
-   "lat": 42.3519125,
-   "lng": -71.05953029999999
-  },
   {
    "kind": "closing",
    "header": "CLOSES 12/19",
