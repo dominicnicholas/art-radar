@@ -1,28 +1,8 @@
 {
- "updated": "2026-12-16T22:45:17.990Z",
- "today": "2026-12-16",
- "through": "2027-01-15",
+ "updated": "2026-12-19T22:46:37.295Z",
+ "today": "2026-12-19",
+ "through": "2027-01-18",
  "openings": [
-  {
-   "id": "list-projects-36-will-stovall",
-   "title": "List Projects 36: Will Stovall",
-   "opens": "2026-12-17",
-   "closes": "2027-04-11",
-   "venue": "MIT List Visual Arts Center",
-   "neighborhood": "Cambridge",
-   "blurb": null,
-   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/MAIN_-Will-Stovall_LP36-scaled.jpg",
-   "address": "20 Ames Street, Cambridge, MA, USA",
-   "lat": 42.3610052,
-   "lng": -71.0878262,
-   "url": "https://artradar.org/exhibition/list-projects-36-will-stovall",
-   "venueUrl": "https://listart.mit.edu/",
-   "reception": {
-    "date": "2026-12-16",
-    "time": "6:00–7:00 PM",
-    "url": "https://listart.mit.edu/calendar/preview-list-projects-36-will-stovall"
-   }
-  },
   {
    "id": "response",
    "title": "Response",
@@ -217,6 +197,66 @@
    "lng": -71.07125979999999,
    "url": "https://artradar.org/exhibition/proyecto-solidaridad-gestionando-ternura",
    "venueUrl": "https://bostonarts.org/"
+  },
+  {
+   "id": "bonita-leflore-kristin-petrillo",
+   "title": "Bonita LeFlore & Kristin Petrillo",
+   "opens": "2027-01-16",
+   "closes": "2027-03-12",
+   "venue": "13FOREST Gallery",
+   "neighborhood": "Arlington",
+   "blurb": "Architecture - both sharp and dreamy",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/LeFlore_The-Boat-House.jpeg",
+   "address": "167a Massachusetts Ave, Arlington, MA 02474, USA",
+   "lat": 42.40529660000001,
+   "lng": -71.1413292,
+   "url": "https://artradar.org/exhibition/bonita-leflore-kristin-petrillo",
+   "venueUrl": "https://13forest.com/"
+  },
+  {
+   "id": "brice-marden-1973-1993",
+   "title": "Brice Marden: 1973–1993",
+   "opens": "2027-01-16",
+   "closes": "2027-03-06",
+   "venue": "Krakow Witkin Gallery",
+   "neighborhood": "Back Bay",
+   "blurb": "A survey of Marden’s work across two decades.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/2027-01-Marden_.jpg",
+   "address": "10 Newbury St 5th floor, Boston, MA 02116, USA",
+   "lat": 42.35225740000001,
+   "lng": -71.0719532,
+   "url": "https://artradar.org/exhibition/brice-marden-1973-1993",
+   "venueUrl": "https://www.krakowwitkingallery.com/"
+  },
+  {
+   "id": "one-wall-one-work-lawrence-weiner",
+   "title": "One Wall, One Work: Lawrence Weiner",
+   "opens": "2027-01-16",
+   "closes": "2027-03-06",
+   "venue": "Krakow Witkin Gallery",
+   "neighborhood": "Back Bay",
+   "blurb": " ”& Across the Great Divide,” a 1991 installation in three parts",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/2027-01-OWOW-Weiner_.jpg",
+   "address": "10 Newbury St 5th floor, Boston, MA 02116, USA",
+   "lat": 42.35225740000001,
+   "lng": -71.0719532,
+   "url": "https://artradar.org/exhibition/one-wall-one-work-lawrence-weiner",
+   "venueUrl": "https://www.krakowwitkingallery.com/"
+  },
+  {
+   "id": "victoria-burge-vija-celmins-robert-ryman-place",
+   "title": "Victoria Burge, Vija Celmins, Robert Ryman: Place",
+   "opens": "2027-01-16",
+   "closes": "2027-03-06",
+   "venue": "Krakow Witkin Gallery",
+   "neighborhood": "Back Bay",
+   "blurb": "Artists of three generations exploring space and materiality.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/2027-01-BurgeCelminsRyman_.jpg",
+   "address": "10 Newbury St 5th floor, Boston, MA 02116, USA",
+   "lat": 42.35225740000001,
+   "lng": -71.0719532,
+   "url": "https://artradar.org/exhibition/victoria-burge-vija-celmins-robert-ryman-place",
+   "venueUrl": "https://www.krakowwitkingallery.com/"
   }
  ]
 }
