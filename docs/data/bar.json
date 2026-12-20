@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:46:37.294Z",
- "today": "2026-12-19",
+ "updated": "2026-12-20T23:20:15.365Z",
+ "today": "2026-12-20",
  "issues": [
   {
    "title": "Your Weekly Art Happenings December 15–22 🎈",
@@ -14,24 +14,6 @@
   }
  ],
  "events": [
-  {
-   "kind": "event",
-   "header": "THUR.12/17–SAT.12/19",
-   "url": "https://www.eventbrite.com/e/merlins-academy-of-magic-and-mysticism-tickets-2004164709597",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-17-merlin-s-academy-of-magic-mysticism",
-   "category": "Interactive Performance",
-   "title": "Merlin'S Academy of Magic + Mysticism",
-   "description": null,
-   "presenter": "Legendary Adventures Entertainment",
-   "location": "Cambridgeside Mall, 100 Cambridgeside Pl.",
-   "online": false,
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "time": "7:00 PM",
-   "lat": 42.3686482,
-   "lng": -71.0764564
-  },
   {
    "kind": "event",
    "header": "FRI.12/18–SUN.12/20",
@@ -52,60 +34,6 @@
   },
   {
    "kind": "event",
-   "header": "SATURDAY 12/19",
-   "url": "https://www.eventbrite.com/e/sanctuary-a-winter-solstice-morning-of-art-sound-restoration-and-reflection-tickets-2005906748081",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-19-sanctuary",
-   "category": "Winter Solstice Gathering",
-   "title": "Sanctuary",
-   "description": "Spend time with Ifé Franklin’s \"Dogon/SiriusB\" and Stephen Hamilton’s \"In the Kitchen Garden\" before sharing in Nepali-inspired tea and a guided sound meditation.",
-   "presenter": "Marlene Boyette",
-   "location": "The Atlas Hotel, Foxglove Terrace, 40 Western Ave., Allston",
-   "online": false,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "11:00 AM–12:30 PM",
-   "lat": 42.3636104,
-   "lng": -71.1217542
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/19",
-   "url": "https://overlapartspace.org/current-exhibitions",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-19--crowded-table-surface-feast-",
-   "category": "Closing Reception",
-   "title": "\"Crowded Table\" + \"Surface Feast\"",
-   "description": null,
-   "presenter": "Overlap Art Space",
-   "location": "112 Van Zandt Ave., Newport, RI",
-   "online": false,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "2:00–4:00 PM",
-   "lat": 41.5000393,
-   "lng": -71.3119264
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/19",
-   "url": "https://www.instagram.com/p/Dg3IGFNyJFO/",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-19-holiday-pop-up",
-   "category": "Event",
-   "title": "Holiday Pop-Up",
-   "description": "Works by local artists and sounds by Mez.Wav and DJ Te",
-   "presenter": "Street Theory Collective",
-   "location": "541 Mass. Ave., Cambridge",
-   "online": false,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "3:00–9:00 PM",
-   "lat": 42.3647456,
-   "lng": -71.1019823
-  },
-  {
-   "kind": "event",
    "header": "SAT.12/19+SUN.12/20",
    "url": "https://www.bostontheatrescene.com/shows-and-events/the-river-echoes/",
    "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
@@ -119,26 +47,8 @@
    "start": "2026-12-19",
    "end": "2026-12-20",
    "time": "3:30 PM",
-   "lat": 42.34445069999999,
-   "lng": -71.07125979999999
-  },
-  {
-   "kind": "event",
-   "header": "SATURDAY 12/19",
-   "url": "https://www.nonevent.org/concerts/2026-12-19-26-party",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-2026-12-19-year-end-party-fundraiser",
-   "category": "Party",
-   "title": "Year-End Party + Fundraiser",
-   "description": "With DJ sets by Mental Drift and Patrick Bryant, live sets, raffle prizes and a silent auction, and more",
-   "presenter": "Non-Event",
-   "location": "Goethe-Institut Boston, 170 Beacon St.",
-   "online": false,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "7:00 PM",
-   "lat": 42.35465809999999,
-   "lng": -71.0764161
+   "lat": 42.3447601,
+   "lng": -71.071426
   },
   {
    "kind": "event",
@@ -155,8 +65,8 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "time": "12:00–6:00 PM",
-   "lat": 42.3708423,
-   "lng": -71.0417449
+   "lat": 42.3708949,
+   "lng": -71.0418427
   },
   {
    "kind": "event",
@@ -195,22 +105,7 @@
    "lng": -71.0862053
   }
  ],
- "closings": [
-  {
-   "kind": "closing",
-   "header": "CLOSES 12/19",
-   "url": "https://projecthustleboston.org",
-   "issue": "https://mailchi.mp/bostonartreview/weekly-art-happenings-december-15-2022",
-   "id": "bar-closes-mijung-yun-gestural-healing-rupture-and-repair",
-   "title": "MiJung Yun: Gestural Healing, Rupture and Repair",
-   "description": null,
-   "venue": "Project Hustle",
-   "location": "59 Wareham St., Boston",
-   "end": "2026-12-19",
-   "lat": 42.3392068,
-   "lng": -71.0677443
-  }
- ],
+ "closings": [],
  "opencalls": [
   {
    "kind": "opencall",

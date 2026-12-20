@@ -209,5 +209,10 @@
   "lat": 42.3410873,
   "lng": -71.0862053,
   "via": "osm"
+ },
+ "31 Liverpool Street, East Boston": {
+  "lat": 42.3708949,
+  "lng": -71.0418427,
+  "via": "osm"
  }
 }
