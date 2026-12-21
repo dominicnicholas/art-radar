@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T22:46:37.295Z",
- "today": "2026-12-19",
- "through": "2027-01-18",
+ "updated": "2026-12-21T22:50:50.230Z",
+ "today": "2026-12-21",
+ "through": "2027-01-20",
  "openings": [
   {
    "id": "response",
@@ -257,6 +257,51 @@
    "lng": -71.0719532,
    "url": "https://artradar.org/exhibition/victoria-burge-vija-celmins-robert-ryman-place",
    "venueUrl": "https://www.krakowwitkingallery.com/"
+  },
+  {
+   "id": "shelter",
+   "title": "Shelter",
+   "opens": "2027-01-20",
+   "closes": "2027-03-30",
+   "venue": " The Gallery at Atlantic Wharf",
+   "neighborhood": "Downtown",
+   "blurb": "Exhibit including works around the theme of shelter.",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/sm_NOE_American_Dream_WestlakeDistrict-Daly-City.jpg",
+   "address": "290 Congress Street, Boston, MA, USA",
+   "lat": 42.3530585,
+   "lng": -71.0524557,
+   "url": "https://artradar.org/exhibition/shelter",
+   "venueUrl": "https://www.fortpointarts.org/gallery-at-atlantic-wharf/"
+  },
+  {
+   "id": "beyond-form",
+   "title": "Beyond Form",
+   "opens": "2027-01-20",
+   "closes": "2027-02-26",
+   "venue": "Cambridge Art Association",
+   "neighborhood": "Cambridge",
+   "blurb": "Presented at the **CAA @ Canal Gallery** (650 E Kendall St, Cambridge)",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/11/beyond-form-call-for-art.png",
+   "address": "Cambridge Art Association, Lowell Street, Cambridge, MA, USA",
+   "lat": 42.3753439,
+   "lng": -71.13357429999999,
+   "url": "https://artradar.org/exhibition/beyond-form",
+   "venueUrl": "https://www.cambridgeart.org/"
+  },
+  {
+   "id": "beneath-a-heavy-sky",
+   "title": "Beneath a Heavy Sky",
+   "opens": "2027-01-20",
+   "closes": "2027-04-18",
+   "venue": "TUAG / Medford (Aidekman Arts Center)",
+   "neighborhood": "Somerville",
+   "blurb": null,
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/11/KeltieFerrisExpanded-scaled.jpg",
+   "address": "40 Talbot Avenue, Medford, MA, USA",
+   "lat": 42.4044944,
+   "lng": -71.11917249999999,
+   "url": "https://artradar.org/exhibition/beneath-a-heavy-sky",
+   "venueUrl": "https://artgalleries.tufts.edu/"
   }
  ]
 }

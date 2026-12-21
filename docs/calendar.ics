@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:opening-response@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -26,7 +26,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-shortcut@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -40,7 +40,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-red-2027-2@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -54,7 +54,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-texture-of@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -68,7 +68,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-seven-beggars-by-way-of-possibility@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -82,7 +82,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-chromatica@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
@@ -96,7 +96,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-between-here-there@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -110,7 +110,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-all-members-show-2027@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -123,7 +123,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-return-renewal@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -136,7 +136,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-the-whisper-of-nature@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-daily-fiber@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:opening-what-we-have-always-known-an-exploration-of-ancestral-intellige
  nce-modern-science-and-the-future-of-human-health@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -182,7 +182,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-proyecto-solidaridad-gestionando-ternura@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -198,7 +198,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-bonita-leflore-kristin-petrillo@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -211,7 +211,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-brice-marden-1973-1993@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -224,7 +224,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-one-wall-one-work-lawrence-weiner@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -238,7 +238,7 @@ CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:opening-victoria-burge-vija-celmins-robert-ryman-place@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -253,95 +253,48 @@ URL:https://artradar.org/exhibition/victoria-burge-vija-celmins-robert-ryma
 CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-18-the-holiday-stroll@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
+UID:opening-shelter@boston-art-map
+DTSTAMP:20261221T225050Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
-SUMMARY:Market: The Holiday Stroll
-LOCATION:The Charles River Speedway\, 525 Western Ave.\, Brighton\, 5:00–
- 9:00 PM (Fri.)\, 11:00 AM–5:00 PM (Sat. + Sun.)
-DESCRIPTION:Presented by the Brighton Bazaar\nhttps://www.instagram.com/p/D
- gvkLb4hZCY/?hl=en\nFrom Boston Art Review’s Weekly Happenings
-URL:https://www.instagram.com/p/DgvkLb4hZCY/?hl=en
-CATEGORIES:Market
+SUMMARY:Opens: Shelter ( The Gallery at Atlantic Wharf)
+LOCATION:290 Congress Street\, Boston\, MA
+DESCRIPTION:Exhibit including works around the theme of shelter.\nOn view t
+ hrough 2027-03-30\nhttps://artradar.org/exhibition/shelter
+URL:https://artradar.org/exhibition/shelter
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-19-the-river-echos@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
+UID:opening-beyond-form@boston-art-map
+DTSTAMP:20261221T225050Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
-SUMMARY:Performance: The River Echos
-LOCATION:BCA Plaza Theater\, 539 Tremont St.
-DESCRIPTION:A dance-theater production inspired by the Ganges River\nPresen
- ted by Kaaya Vritti Dancer's Collective and Souls of India\nHours: 3:30 PM
- \nhttps://www.bostontheatrescene.com/shows-and-events/the-river-echoes/\nF
- rom Boston Art Review’s Weekly Happenings
-URL:https://www.bostontheatrescene.com/shows-and-events/the-river-echoes/
-CATEGORIES:Performance
+SUMMARY:Opens: Beyond Form (Cambridge Art Association)
+LOCATION:Cambridge Art Association\, Lowell Street\, Cambridge\, MA
+DESCRIPTION:Presented at the **CAA @ Canal Gallery** (650 E Kendall St\, Ca
+ mbridge)\nOn view through 2027-02-26\nhttps://artradar.org/exhibition/beyo
+ nd-form
+URL:https://artradar.org/exhibition/beyond-form
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
-UID:bar-2026-12-20--press@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART:20261220T170000Z
-DTEND:20261220T230000Z
-SUMMARY:Open Studios: Ñ Press
-LOCATION:Maverick Landing Community Services\, 31 Liverpool St.\, East Bost
- on
-DESCRIPTION:Make cards\, shirts\, gifts\, and friends!\nPresented by ñ pre
- ss\nhttps://www.instagram.com/p/DgqVGF6k_iW/?img_index=1\nFrom Boston Art 
- Review’s Weekly Happenings
-URL:https://www.instagram.com/p/DgqVGF6k_iW/?img_index=1
-CATEGORIES:Open Studios
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-20-here-there@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART:20261220T190000Z
-DTEND:20261220T213000Z
-SUMMARY:Screening: Here & There
-LOCATION:MIT D-Lab\, 265 Mass. Ave.\, Cambridge
-DESCRIPTION:Short films by individuals from refugee and displaced communiti
- es from South Sudan\, Syria\, Cambodia\, and Palestine\nPresented by Creat
- ive Learning Haven and MIT D-Lab\nhttps://luma.com/khtzek32\nFrom Boston A
- rt Review’s Weekly Happenings
-URL:https://luma.com/khtzek32
-CATEGORIES:Screening
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-2026-12-20-holigays@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART:20261221T003000Z
-DTEND:20261221T023000Z
-SUMMARY:Performance: Holigays
-LOCATION:New England Conservatory\, Jordan Hall\, 30 Gainsborough St.
-DESCRIPTION:Presented by Boston Gay Men's Chorus\nhttps://bgmc.my.salesforc
- e-sites.com/ticket/?orderSource=BostonArtsReview#/instances/a03Pn00001TkmB
- iIAJ\nFrom Boston Art Review’s Weekly Happenings
-URL:https://bgmc.my.salesforce-sites.com/ticket/?orderSource=BostonArtsRevi
- ew#/instances/a03Pn00001TkmBiIAJ
-CATEGORIES:Performance
-END:VEVENT
-BEGIN:VEVENT
-UID:bar-call-open-call-the-triennial-2028-accelerator@boston-art-map
-DTSTAMP:20261220T232015Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:opening-beneath-a-heavy-sky@boston-art-map
+DTSTAMP:20261221T225050Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
-SUMMARY:Deadline: Open Call: The Triennial 2028 Accelerator
-DESCRIPTION:The Triennial’s Public Art Accelerator returns with an open c
- all for three experienced Greater Boston–based artists to be a part of C
- ohort Ten of the Accelerator and the next Triennial in 2028. Workshops wil
- l run from March to June 2027 and will culminate in the inclusion of artis
- t-driven proposals within the Triennial 2028 exhibition\, set to open May 
- 2028.\nhttps://www.thetriennial.org/open-call
-URL:https://www.thetriennial.org/open-call
-CATEGORIES:Open call
+SUMMARY:Opens: Beneath a Heavy Sky (TUAG / Medford (Aidekman Arts Center))
+LOCATION:40 Talbot Avenue\, Medford\, MA
+DESCRIPTION:On view through 2027-04-18\nhttps://artradar.org/exhibition/ben
+ eath-a-heavy-sky
+URL:https://artradar.org/exhibition/beneath-a-heavy-sky
+CATEGORIES:Opening
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-concert-zine-project@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -357,7 +310,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-greenhut-artist-residency@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -371,7 +324,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-kin@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
@@ -391,7 +344,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-advocacy-is-love@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -409,7 +362,7 @@ CATEGORIES:Open call
 END:VEVENT
 BEGIN:VEVENT
 UID:bar-call-open-call-commercial-break@boston-art-map
-DTSTAMP:20261220T232015Z
+DTSTAMP:20261221T225050Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
