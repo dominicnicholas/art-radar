@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T01:16:26.145Z",
- "today": "2026-12-22",
- "through": "2027-01-21",
+ "updated": "2026-12-23T22:55:33.821Z",
+ "today": "2026-12-23",
+ "through": "2027-01-22",
  "openings": [
   {
    "id": "response",
@@ -317,6 +317,36 @@
    "lng": -71.11426089999999,
    "url": "https://artradar.org/exhibition/sonia-almeida-margins-of-error",
    "venueUrl": "https://carpenter.center/"
+  },
+  {
+   "id": "group-exhibition-curated-by-robin-hauck",
+   "title": "Group exhibition curated by Robin Hauck",
+   "opens": "2027-01-22",
+   "closes": "2027-02-27",
+   "venue": "LaMontagne Gallery",
+   "neighborhood": "South End",
+   "blurb": "Group exhibition curated by Robin Hauck",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/Screenshot-2026-10-30-at-11.10.18-AM.png",
+   "address": "450 Harrison Avenue #1, Boston, MA 02118, USA",
+   "lat": 42.342671,
+   "lng": -71.0645701,
+   "url": "https://artradar.org/exhibition/group-exhibition-curated-by-robin-hauck",
+   "venueUrl": "https://www.lamontagnegallery.com/"
+  },
+  {
+   "id": "dasa-kulikova",
+   "title": "Daša Kulikova",
+   "opens": "2027-01-22",
+   "closes": "2027-03-13",
+   "venue": "Steven Zevitas Gallery",
+   "neighborhood": "South End",
+   "blurb": "Solo exhibition of new works",
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-1.01.58-PM-scaled.png",
+   "address": "450 Harrison Avenue, Boston, MA 02118, USA",
+   "lat": 42.342671,
+   "lng": -71.0645701,
+   "url": "https://artradar.org/exhibition/dasa-kulikova",
+   "venueUrl": "https://www.stevenzevitasgallery.com/"
   }
  ]
 }
