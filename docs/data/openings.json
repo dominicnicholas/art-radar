@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T22:46:41.313Z",
- "today": "2026-12-25",
- "through": "2027-01-24",
+ "updated": "2026-12-28T14:49:26.163Z",
+ "today": "2026-12-26",
+ "through": "2027-01-25",
  "openings": [
   {
    "id": "response",
@@ -347,6 +347,21 @@
    "lng": -71.0645701,
    "url": "https://artradar.org/exhibition/dasa-kulikova",
    "venueUrl": "https://www.stevenzevitasgallery.com/"
+  },
+  {
+   "id": "computing-the-body-the-body-cannot-be-computed",
+   "title": "Computing the Body/The Body Cannot Be Computed",
+   "opens": "2027-01-25",
+   "closes": "2027-04-03",
+   "venue": "Gallery 360 at Northeastern University",
+   "neighborhood": "Fenway",
+   "blurb": null,
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/10/DSF7245-scaled.jpg",
+   "address": "Ell Hall, 346 Huntington Ave, Boston, MA 02115, USA",
+   "lat": 42.3398578,
+   "lng": -71.088109,
+   "url": "https://artradar.org/exhibition/computing-the-body-the-body-cannot-be-computed",
+   "venueUrl": "https://camd.northeastern.edu/center-for-the-arts/gallery-360/"
   }
  ]
 }
