@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T14:49:26.163Z",
- "today": "2026-12-26",
- "through": "2027-01-25",
+ "updated": "2026-12-29T22:49:30.570Z",
+ "today": "2026-12-29",
+ "through": "2027-01-28",
  "openings": [
   {
    "id": "response",
@@ -308,7 +308,7 @@
    "title": "Sónia Almeida: Margins of Error",
    "opens": "2027-01-21",
    "closes": "2027-04-04",
-   "venue": "Carpenter Center for the Visual Arts",
+   "venue": "Carpenter Center for the Visual Arts at Harvard University",
    "neighborhood": "Cambridge",
    "blurb": null,
    "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/11/Sonia-Webpage.jpeg",
@@ -362,6 +362,21 @@
    "lng": -71.088109,
    "url": "https://artradar.org/exhibition/computing-the-body-the-body-cannot-be-computed",
    "venueUrl": "https://camd.northeastern.edu/center-for-the-arts/gallery-360/"
+  },
+  {
+   "id": "smfa-at-150-proof-of-context-in-the-21st-century",
+   "title": "SMFA at 150: Proof of Context in the 21st Century",
+   "opens": "2027-01-28",
+   "closes": "2027-04-18",
+   "venue": "TUAG / Boston  (SMFA at Tufts)",
+   "neighborhood": "Fenway",
+   "blurb": null,
+   "image": "https://barmap.wpenginepowered.com/wp-content/uploads/2026/11/Baxter_hissthename-scaled.jpg",
+   "address": "230 Fenway, Boston, MA, USA",
+   "lat": 42.33856369999999,
+   "lng": -71.0966091,
+   "url": "https://artradar.org/exhibition/smfa-at-150-proof-of-context-in-the-21st-century",
+   "venueUrl": "https://artgalleries.tufts.edu/"
   }
  ]
 }
